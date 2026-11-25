@@ -1,0 +1,5 @@
+reportlab>=4.0
+pymupdf>=1.24
+python-docx>=1.1
+# docx_agent_kit: installed from the OpenCode skill pack (see README.md).
+# It fills python-docx's gaps: fields, hyperlinks, borders, cell shading.

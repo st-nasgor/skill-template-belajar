@@ -1,0 +1,1340 @@
+{
+ "meta": {
+  "title": "PAKET EKONOMI SUSULAN - KELAS X",
+  "subtitle": "Dari kisi-kisi resmi: 15 soal (10 PG + 5 esai) | Kajian ilmu ekonomi dan kegiatan ekonomi",
+  "footer": "Paket Ekonomi Susulan - Kelas X",
+  "theme": "amber",
+  "page_word": "Hal."
+ },
+ "blocks": [
+  {
+   "type": "band",
+   "text": "PAKET EKONOMI SUSULAN - KELAS X",
+   "subtitle": "Dari kisi-kisi resmi: 15 soal (10 PG + 5 esai) | Kajian ilmu ekonomi dan kegiatan ekonomi",
+   "fill": null,
+   "gap": -0.0
+  },
+  {
+   "type": "p",
+   "text": "Format sama seperti paket sebelumnya: <b>ringkasan + langkah menjawab</b>, <b>soal latihan</b>, lalu <b>kunci dan pembahasan</b>. Baca ringkasan, langsung kerjakan soal, baru cocokkan dengan kunci.",
+   "gap": 8.21
+  },
+  {
+   "type": "callout",
+   "variant": "note",
+   "title": "Catatan",
+   "items": [
+    "Ini menggantikan bagian Ekonomi di Day 4. Kisi-kisi resmi ini lebih luas: ada <b>pelaku ekonomi, saluran distribusi, literasi keuangan, perluasan produksi, jenis tenaga kerja, hukum hasil menurun, dan circular flow diagram</b>.",
+    "Soal PG berbentuk <b>artikel, ilustrasi, atau gambar</b>, jadi cari <b>kata kunci</b> di teks, lalu cocokkan dengan konsep. Soal esai menuntut analisis dan hitungan, jadi tulis langkah dan rumus.",
+    "Soal latihan di sini buatanku. Fokus ke caranya, bukan hafal soal."
+   ],
+   "gap": -2.21
+  },
+  {
+   "type": "h2",
+   "text": "Peta kisi-kisi dan tips menjawab",
+   "gap": 11.76
+  },
+  {
+   "type": "table",
+   "widths": [
+    0.0805,
+    0.3793,
+    0.1264,
+    0.4138
+   ],
+   "header": [
+    "No",
+    "Materi",
+    "Bentuk",
+    "Tips"
+   ],
+   "rows": [
+    [
+     "1",
+     "Kelangkaan, masalah pokok, prinsip, motif, tindakan ekonomi",
+     "PG (L3)",
+     "Cari kata kunci: kebutuhan tak terbatas, pilihan, \"hemat\", \"untung\""
+    ],
+    [
+     "2",
+     "Macam kebutuhan dan barang",
+     "PG (L2)",
+     "Tentukan dasar penggolongan (intensitas, waktu, sifat, subjek, proses, pemakaian)"
+    ],
+    [
+     "3",
+     "Pembagian ilmu ekonomi, tokoh",
+     "PG (L2)",
+     "Hafal tokoh dan karyanya"
+    ],
+    [
+     "4",
+     "Pelaku ekonomi",
+     "PG (L2)",
+     "Tiap pelaku punya peran dan arus uang"
+    ],
+    [
+     "5",
+     "Saluran distribusi",
+     "PG (L3)",
+     "Hitung berapa perantara antara produsen dan konsumen"
+    ],
+    [
+     "6",
+     "Literasi keuangan: skala prioritas",
+     "PG (L3)",
+     "Kebutuhan pokok dulu, tabungan, baru keinginan"
+    ],
+    [
+     "7",
+     "Perluasan produksi",
+     "PG (L3)",
+     "Hafalkan 5 cara dan contohnya"
+    ],
+    [
+     "8",
+     "Sistem ekonomi di dunia",
+     "PG (L3)",
+     "Siapa yang menentukan produksi: pasar atau negara"
+    ],
+    [
+     "9",
+     "Usaha mengolah alam",
+     "PG (L3)",
+     "Ekstraktif (mengambil) vs agraris (mengolah)"
+    ],
+    [
+     "10",
+     "Jenis tenaga kerja",
+     "PG (L2)",
+     "Terdidik, terlatih, tidak terdidik dan tidak terlatih"
+    ],
+    [
+     "11",
+     "Biaya peluang",
+     "Esai (L3)",
+     "Alternatif terbaik yang dikorbankan"
+    ],
+    [
+     "12",
+     "Hukum hasil menurun",
+     "Esai (L3)",
+     "Hitung produk marginal dari tabel"
+    ],
+    [
+     "13-14",
+     "Biaya produksi",
+     "Esai (L2)",
+     "TC = TFC + TVC, AC = TC/Q, MC"
+    ],
+    [
+     "15",
+     "Circular flow diagram",
+     "Esai (L2)",
+     "Aliran barang/ faktor dan aliran uang"
+    ]
+   ],
+   "size": 8.0,
+   "leading": 11.0,
+   "row_heights": [
+    17.0,
+    28.0,
+    28.0,
+    17.0,
+    17.0,
+    28.0,
+    28.0,
+    17.0,
+    28.0,
+    17.0,
+    28.0,
+    17.0,
+    17.0,
+    17.0,
+    17.0
+   ],
+   "gap": 0.84
+  },
+  {
+   "type": "page_break"
+  },
+  {
+   "type": "band",
+   "text": "RINGKASAN MATERI",
+   "subtitle": null,
+   "fill": null,
+   "gap": -0.0
+  },
+  {
+   "type": "h2",
+   "text": "1. Kelangkaan, Masalah Pokok, Prinsip, Motif, dan Tindakan Ekonomi",
+   "gap": 11.76
+  },
+  {
+   "type": "bullets",
+   "items": [
+    "<b>Kelangkaan:</b> kebutuhan manusia <b>tidak terbatas</b>, alat pemuas <b>terbatas</b>. Penyebab: sumber daya alam terbatas, jumlah penduduk dan kebutuhan bertambah, keterbatasan kemampuan, distribusi tidak merata.",
+    "<b>Masalah pokok ekonomi modern: What</b> (barang dan jasa apa yang diproduksi), <b>How</b> (bagaimana cara/ teknologi produksi), <b>For whom</b> (untuk siapa hasilnya didistribusikan).",
+    "<b>Prinsip ekonomi:</b> dengan pengorbanan sekecil-kecilnya memperoleh hasil semaksimal mungkin.",
+    "<b>Motif ekonomi:</b> dorongan melakukan kegiatan ekonomi (memenuhi kebutuhan, mencari <b>keuntungan</b>, penghargaan/ status, kekuasaan, rasa aman, sosial). <b>Tindakan ekonomi:</b> perbuatan nyata memenuhi kebutuhan berdasarkan prinsip dan motif ekonomi."
+   ],
+   "gap": 3.05
+  },
+  {
+   "type": "h2",
+   "text": "2. Macam Kebutuhan dan Macam Barang",
+   "gap": 9.55
+  },
+  {
+   "type": "table",
+   "widths": [
+    0.2644,
+    0.7356
+   ],
+   "header": [
+    "Dasar",
+    "Golongan (contoh)"
+   ],
+   "rows": [
+    [
+     "Kebutuhan - intensitas",
+     "Primer (sandang, pangan, papan), sekunder (kulkas, motor), tersier (mobil mewah, perhiasan)"
+    ],
+    [
+     "Kebutuhan - waktu",
+     "Sekarang (makan hari ini), masa depan (tabungan, asuransi pendidikan)"
+    ],
+    [
+     "Kebutuhan - sifat",
+     "Jasmani (makan, tidur), rohani (ibadah, hiburan, pendidikan)"
+    ],
+    [
+     "Kebutuhan - subjek",
+     "Individu (seragam pribadi), kolektif (jalan, jembatan, keamanan)"
+    ],
+    [
+     "Barang - hubungan",
+     "Substitusi (beras-jagung), komplementer (printer-tinta), netral (buku-sepatu)"
+    ],
+    [
+     "Barang - cara memperoleh",
+     "Bebas (udara, sinar matahari), ekonomi (perlu pengorbanan)"
+    ],
+    [
+     "Barang - proses",
+     "Mentah (kapas), setengah jadi (benang, kain), jadi (kemeja)"
+    ],
+    [
+     "Barang - pemakaian",
+     "Konsumsi (makanan, pakaian), modal/ produksi (mesin, bahan baku)"
+    ]
+   ],
+   "size": 8.2,
+   "leading": 11.2,
+   "row_heights": [
+    17.2,
+    28.4,
+    17.2,
+    17.2,
+    17.2,
+    17.2,
+    28.4,
+    17.2,
+    17.2
+   ],
+   "gap": 0.84
+  },
+  {
+   "type": "h2",
+   "text": "3. Pembagian Ilmu Ekonomi dan Tokoh",
+   "gap": 11.76
+  },
+  {
+   "type": "table",
+   "widths": [
+    0.2069,
+    0.7931
+   ],
+   "header": [
+    "Pembagian",
+    "Isi"
+   ],
+   "rows": [
+    [
+     "Mikro / Makro",
+     "Mikro: individu, rumah tangga, perusahaan, harga produk. Makro: nasional (inflasi, pengangguran, pertumbuhan, APBN)"
+    ],
+    [
+     "Deskriptif",
+     "Menggambarkan fakta apa adanya (data, statistik)"
+    ],
+    [
+     "Teori ekonomi",
+     "Menjelaskan hubungan sebab-akibat/ hukum (hukum permintaan)"
+    ],
+    [
+     "Terapan/ kebijakan",
+     "Penerapan teori pada bidang tertentu (manajemen, akuntansi, kebijakan)"
+    ],
+    [
+     "Syariah",
+     "Prinsip Islam: tanpa riba, bagi hasil"
+    ]
+   ],
+   "size": 8.2,
+   "leading": 11.2,
+   "row_heights": [
+    17.2,
+    28.4,
+    17.2,
+    17.2,
+    17.2,
+    17.2
+   ],
+   "gap": 0.84
+  },
+  {
+   "type": "table",
+   "widths": [
+    0.2069,
+    0.7931
+   ],
+   "header": [
+    "Tokoh",
+    "Gagasan"
+   ],
+   "rows": [
+    [
+     "Adam Smith",
+     "Bapak ekonomi modern; The Wealth of Nations (1776); invisible hand, pembagian kerja, pasar bebas"
+    ],
+    [
+     "David Ricardo",
+     "Keunggulan komparatif dalam perdagangan internasional; hukum hasil menurun (dikembangkan)"
+    ],
+    [
+     "Thomas Malthus",
+     "Penduduk tumbuh deret ukur, pangan deret hitung"
+    ],
+    [
+     "Karl Marx",
+     "Das Kapital; pertentangan kelas kapitalis dan proletar"
+    ],
+    [
+     "Alfred Marshall",
+     "Ekonomi neoklasik; permintaan dan penawaran (mikro)"
+    ],
+    [
+     "John M. Keynes",
+     "Ekonomi makro; peran pemerintah mengatasi pengangguran; General Theory"
+    ],
+    [
+     "Mohammad Hatta",
+     "Bapak koperasi Indonesia"
+    ]
+   ],
+   "size": 8.2,
+   "leading": 11.2,
+   "row_heights": [
+    17.2,
+    28.4,
+    28.4,
+    17.2,
+    17.2,
+    17.2,
+    17.2,
+    17.2
+   ],
+   "gap": 0.0
+  },
+  {
+   "type": "page_break"
+  },
+  {
+   "type": "h2",
+   "text": "4. Pelaku Ekonomi dan Circular Flow Diagram",
+   "gap": 2.76
+  },
+  {
+   "type": "table",
+   "widths": [
+    0.2644,
+    0.7356
+   ],
+   "header": [
+    "Pelaku",
+    "Peran"
+   ],
+   "rows": [
+    [
+     "Rumah tangga konsumen (keluarga)",
+     "Pemilik faktor produksi (tenaga kerja, tanah, modal, skill); konsumen barang dan jasa; menerima upah, sewa, bunga, laba; membayar pajak; menabung"
+    ],
+    [
+     "Rumah tangga produsen (perusahaan)",
+     "Memakai faktor produksi, menghasilkan barang dan jasa, membayar balas jasa dan pajak"
+    ],
+    [
+     "Pemerintah",
+     "Mengatur ekonomi, memungut pajak, memberi subsidi, menyediakan barang publik"
+    ],
+    [
+     "Masyarakat luar negeri",
+     "Ekspor dan impor, investasi asing"
+    ],
+    [
+     "Lembaga keuangan",
+     "Menghimpun tabungan dan menyalurkan kredit/ investasi"
+    ]
+   ],
+   "size": 8.2,
+   "leading": 11.2,
+   "row_heights": [
+    17.2,
+    28.4,
+    28.4,
+    28.4,
+    17.2,
+    17.2
+   ],
+   "gap": 0.84
+  },
+  {
+   "type": "p",
+   "text": "<b>Circular flow (dua sektor):</b> rumah tangga menyediakan faktor produksi ke perusahaan di <b>pasar faktor produksi</b> dan menerima balas jasa (upah, sewa, bunga, laba). Perusahaan menyediakan barang dan jasa di <b>pasar barang dan jasa</b> dan menerima pengeluaran konsumsi.",
+   "gap": 2.21
+  },
+  {
+   "type": "table",
+   "gap": 4.17,
+   "size": 8.2,
+   "leading": 11.2,
+   "widths": [
+    0.3,
+    0.7
+   ],
+   "header": [
+    "Sektor",
+    "Peran dalam circular flow"
+   ],
+   "rows": [
+    [
+     "Rumah tangga",
+     "Menyediakan faktor produksi (tenaga kerja, tanah, modal) ke perusahaan lewat pasar faktor produksi; membayar barang dan jasa ke perusahaan lewat pasar barang dan jasa."
+    ],
+    [
+     "Perusahaan",
+     "Menggunakan faktor produksi untuk menghasilkan barang dan jasa; membayar balas jasa (upah, sewa, bunga, laba) kepada rumah tangga."
+    ],
+    [
+     "Pasar faktor produksi",
+     "Tempat rumah tangga dan perusahaan bertemu untuk melakukan barter faktor produksi dengan balas jasa."
+    ],
+    [
+     "Pasar barang dan jasa",
+     "Tempat rumah tangga dan perusahaan bertemu untuk melakukan barter barang dan jasa dengan uang."
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Tiga sektor menambah <b>pemerintah</b> (pajak, belanja pemerintah, subsidi). Empat sektor menambah <b>luar negeri</b> (ekspor, impor). Lima sektor menambah <b>lembaga keuangan</b> (tabungan dan investasi).",
+   "size": 8.4,
+   "leading": 11.5,
+   "gap": 12.02
+  },
+  {
+   "type": "h2",
+   "text": "5. Saluran Distribusi",
+   "gap": 9.74
+  },
+  {
+   "type": "table",
+   "widths": [
+    0.1839,
+    0.4943,
+    0.3218
+   ],
+   "header": [
+    "Saluran",
+    "Alur",
+    "Contoh"
+   ],
+   "rows": [
+    [
+     "Langsung",
+     "Produsen - Konsumen",
+     "Petani jual di kebun, toko pabrik, penjualan online langsung"
+    ],
+    [
+     "Semi langsung",
+     "Produsen - Pengecer - Konsumen",
+     "Pabrik menjual ke toko lalu ke pembeli"
+    ],
+    [
+     "Tidak langsung",
+     "Produsen - Grosir - Pengecer - Konsumen Produsen - Agen - Pengecer - Konsumen Produsen - Agen - Grosir - Pengecer - Konsumen",
+     "Distribusi barang konsumsi massal (sabun, sepatu)"
+    ]
+   ],
+   "size": 8.2,
+   "leading": 11.2,
+   "row_heights": [
+    17.2,
+    28.4,
+    28.4,
+    39.6
+   ],
+   "gap": 0.84
+  },
+  {
+   "type": "p",
+   "text": "Cara menganalisis gambar: <b>hitung perantara</b> di antara produsen dan konsumen. Nol = langsung; satu (pengecer) = semi langsung; dua atau lebih = tidak langsung.",
+   "size": 8.4,
+   "leading": 11.5,
+   "gap": 2.02
+  },
+  {
+   "type": "page_break"
+  },
+  {
+   "type": "h2",
+   "text": "6. Literasi Keuangan: Skala Prioritas",
+   "gap": 2.76
+  },
+  {
+   "type": "bullets",
+   "items": [
+    "<b>Literasi keuangan:</b> pengetahuan, keterampilan, dan keyakinan mengelola uang (anggaran, menabung, investasi, menghindari utang konsumtif).",
+    "<b>Skala prioritas:</b> kebutuhan <b>pokok dan wajib</b> (makan, sekolah, tagihan) dulu, lalu <b>tabungan/ dana darurat</b>, kebutuhan sekunder, terakhir <b>keinginan/ hiburan</b>.",
+    "Aturan umum <b>50/30/20</b>: 50% kebutuhan, 30% keinginan, 20% tabungan dan investasi. Dana darurat idealnya 3-6 bulan pengeluaran."
+   ],
+   "gap": 3.05
+  },
+  {
+   "type": "callout",
+   "variant": "tip",
+   "text": "uang saku Rp1.000.000. Prioritas: transport dan makan dulu, menyisihkan tabungan, baru nonton atau beli kuota hiburan. Jangan membeli keinginan (gawai baru) lebih dulu atau berutang untuk gaya hidup.",
+   "title": "Contoh:",
+   "gap": -1.21
+  },
+  {
+   "type": "h2",
+   "text": "7. Perluasan Produksi",
+   "gap": 11.76
+  },
+  {
+   "type": "table",
+   "widths": [
+    0.1839,
+    0.4598,
+    0.3563
+   ],
+   "header": [
+    "Cara",
+    "Artinya",
+    "Contoh"
+   ],
+   "rows": [
+    [
+     "Intensifikasi",
+     "Meningkatkan hasil tanpa menambah lahan/ faktor, dengan teknologi dan cara lebih baik",
+     "Pupuk dan bibit unggul di lahan yang sama"
+    ],
+    [
+     "Ekstensifikasi",
+     "Menambah luas lahan/ faktor produksi",
+     "Membuka lahan baru, menambah mesin dan cabang"
+    ],
+    [
+     "Diversifikasi",
+     "Menganekaragamkan jenis produk/ usaha",
+     "Toko roti menambah kue kering dan minuman"
+    ],
+    [
+     "Rasionalisasi",
+     "Meningkatkan efisiensi, mis. dengan mesin/ mekanisasi",
+     "Mengganti kerja manual dengan mesin"
+    ],
+    [
+     "Spesialisasi",
+     "Fokus pada satu jenis produk/ kegiatan",
+     "Pabrik hanya memproduksi sepatu olahraga"
+    ]
+   ],
+   "size": 8.2,
+   "leading": 11.2,
+   "row_heights": [
+    17.2,
+    28.4,
+    28.4,
+    28.4,
+    28.4,
+    28.4
+   ],
+   "gap": 0.84
+  },
+  {
+   "type": "h2",
+   "text": "8. Sistem Ekonomi Negara di Dunia",
+   "gap": 11.76
+  },
+  {
+   "type": "table",
+   "widths": [
+    0.2184,
+    0.4713,
+    0.3103
+   ],
+   "header": [
+    "Sistem",
+    "Ciri",
+    "Contoh"
+   ],
+   "rows": [
+    [
+     "Tradisional",
+     "Adat dan kebiasaan, gotong royong, teknologi sederhana",
+     "Masyarakat adat terpencil"
+    ],
+    [
+     "Pasar (liberal/ kapitalis)",
+     "Hak milik pribadi, harga oleh pasar, persaingan, tujuan laba",
+     "Amerika Serikat"
+    ],
+    [
+     "Terpusat (komando/ sosialis)",
+     "Negara merencanakan produksi dan distribusi, sumber daya milik negara",
+     "Kuba, Korea Utara, Uni Soviet (dulu)"
+    ],
+    [
+     "Campuran",
+     "Pasar dan negara berperan bersama",
+     "Indonesia (Pasal 33 UUD 1945)"
+    ]
+   ],
+   "size": 8.2,
+   "leading": 11.2,
+   "row_heights": [
+    17.2,
+    28.4,
+    28.4,
+    28.4,
+    17.2
+   ],
+   "gap": 0.84
+  },
+  {
+   "type": "page_break"
+  },
+  {
+   "type": "h2",
+   "text": "9. Usaha Mengolah Alam dan 10. Jenis Tenaga Kerja",
+   "gap": 2.76
+  },
+  {
+   "type": "table",
+   "widths": [
+    0.1839,
+    0.4483,
+    0.3678
+   ],
+   "header": [
+    "Usaha",
+    "Arti",
+    "Contoh"
+   ],
+   "rows": [
+    [
+     "Ekstraktif",
+     "Mengambil langsung kekayaan alam tanpa mengolah/ membudidayakan",
+     "Pertambangan, nelayan penangkap ikan, penebangan hutan"
+    ],
+    [
+     "Agraris",
+     "Mengolah/ membudidayakan alam",
+     "Pertanian, perkebunan, peternakan, budidaya ikan (kolam lele)"
+    ],
+    [
+     "Industri",
+     "Mengolah bahan jadi barang lain",
+     "Pabrik tekstil, makanan"
+    ],
+    [
+     "Perdagangan, jasa",
+     "Jual beli dan layanan",
+     "Toko, bank, transportasi"
+    ]
+   ],
+   "size": 8.2,
+   "leading": 11.2,
+   "row_heights": [
+    17.2,
+    28.4,
+    28.4,
+    17.2,
+    17.2
+   ],
+   "gap": 0.84
+  },
+  {
+   "type": "table",
+   "widths": [
+    0.2644,
+    0.3563,
+    0.3793
+   ],
+   "header": [
+    "Tenaga kerja",
+    "Ciri",
+    "Contoh"
+   ],
+   "rows": [
+    [
+     "Terdidik",
+     "Keahlian dari pendidikan formal tinggi",
+     "Dokter, insinyur, guru, pengacara"
+    ],
+    [
+     "Terlatih",
+     "Keahlian dari pelatihan/ pengalaman",
+     "Montir, penjahit, sopir, tukang las"
+    ],
+    [
+     "Tidak terdidik dan tidak terlatih",
+     "Mengandalkan tenaga fisik",
+     "Kuli angkut, buruh kasar"
+    ]
+   ],
+   "size": 8.2,
+   "leading": 11.2,
+   "row_heights": [
+    17.2,
+    28.4,
+    17.2,
+    28.4
+   ],
+   "gap": 0.0
+  },
+  {
+   "type": "p",
+   "text": "Menurut sifat kerja: tenaga kerja <b>jasmani</b> (otot) dan <b>rohani</b> (pikiran).",
+   "size": 8.4,
+   "leading": 11.5,
+   "gap": 2.02
+  },
+  {
+   "type": "h2",
+   "text": "11. Biaya Peluang (Opportunity Cost)",
+   "gap": 9.74
+  },
+  {
+   "type": "bullets",
+   "items": [
+    "<b>Biaya peluang</b> = nilai <b>alternatif terbaik berikutnya</b> yang dikorbankan saat memilih satu pilihan."
+   ],
+   "gap": 3.05
+  },
+  {
+   "type": "callout",
+   "variant": "tip",
+   "text": "Pak Tono punya lahan 1 hektar. Padi menghasilkan Rp15 juta, jagung Rp12 juta, kedelai Rp9 juta. Jika memilih <b>padi</b>, biaya peluangnya = alternatif terbaik yang ditinggalkan = <b>jagung, Rp12 juta</b>. Jika memilih <b>jagung</b>, biaya peluangnya = padi, <b>Rp15 juta</b>.",
+   "title": "Contoh:",
+   "gap": -1.21
+  },
+  {
+   "type": "h2",
+   "text": "12. Hukum Hasil Menurun (Law of Diminishing Returns)",
+   "gap": 11.76
+  },
+  {
+   "type": "bullets",
+   "items": [
+    "Jika satu faktor produksi variabel (mis. tenaga kerja) ditambah terus sedangkan faktor lain <b>tetap</b>, mula-mula produk total naik, lalu <b>tambahan hasil (produk marginal) mulai menurun</b>, dan akhirnya bisa nol atau negatif.",
+    "<b>Produk marginal MP = perubahan TP / perubahan tenaga kerja</b> (tambahan hasil dari satu tenaga kerja tambahan). <b>Produk rata-rata AP = TP / tenaga kerja</b>."
+   ],
+   "gap": 3.05
+  },
+  {
+   "type": "table",
+   "widths": [
+    0.2304,
+    0.0962,
+    0.0962,
+    0.0962,
+    0.0962,
+    0.0962,
+    0.0962,
+    0.0962,
+    0.0962
+   ],
+   "header": [
+    "Tenaga kerja (L)",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "rows": [
+    [
+     "Produk total (TP)",
+     "10",
+     "25",
+     "45",
+     "60",
+     "70",
+     "75",
+     "75",
+     "70"
+    ],
+    [
+     "Produk marginal (MP)",
+     "10",
+     "15",
+     "20",
+     "15",
+     "10",
+     "5",
+     "0",
+     "-5"
+    ]
+   ],
+   "size": 8.0,
+   "leading": 11.0,
+   "row_heights": [
+    17.0,
+    17.0,
+    17.0
+   ],
+   "gap": -1.21
+  },
+  {
+   "type": "p",
+   "text": "Hasil menurun mulai berlaku saat <b>MP mulai turun</b> (tenaga kerja ke-4: 20 turun ke 15). TP maksimum = 75 (MP = 0 pada L = 7). Menambah tenaga kerja ke-8 membuat TP turun (MP negatif).",
+   "size": 8.4,
+   "leading": 11.5,
+   "gap": 2.02
+  },
+  {
+   "type": "page_break"
+  },
+  {
+   "type": "h2",
+   "text": "13-14. Biaya Produksi",
+   "gap": 2.76
+  },
+  {
+   "type": "table",
+   "widths": [
+    0.2644,
+    0.7356
+   ],
+   "header": [
+    "Istilah",
+    "Rumus"
+   ],
+   "rows": [
+    [
+     "Biaya tetap (TFC)",
+     "Tidak berubah walau produksi berubah (sewa, gaji tetap, penyusutan)"
+    ],
+    [
+     "Biaya variabel (TVC)",
+     "TVC = biaya variabel per unit x Q (bahan baku, upah borongan)"
+    ],
+    [
+     "Biaya total (TC)",
+     "TC = TFC + TVC"
+    ],
+    [
+     "Biaya rata-rata (AC)",
+     "AC = TC / Q (AC = AFC + AVC; AFC = TFC/Q; AVC = TVC/Q)"
+    ],
+    [
+     "Biaya marjinal (MC)",
+     "MC = perubahan TC / perubahan Q"
+    ],
+    [
+     "Penerimaan (TR) dan laba",
+     "TR = P x Q; Laba = TR - TC"
+    ]
+   ],
+   "size": 8.4,
+   "leading": 11.4,
+   "row_heights": [
+    17.4,
+    17.4,
+    17.4,
+    17.4,
+    17.4,
+    17.4,
+    17.4
+   ],
+   "gap": 0.84
+  },
+  {
+   "type": "callout",
+   "variant": "tip",
+   "text": "sewa tempat Rp1.000.000 dan penyusutan alat Rp500.000 (tetap); bahan baku Rp6.000, upah Rp2.000, kemasan Rp1.000 per bungkus (variabel). TFC = 1.500.000. Biaya variabel per bungkus = 9.000, TVC = 9.000 x 200 = 1.800.000. TC = 1.500.000 + 1.800.000 = <b>3.300.000</b>. AC = 3.300.000 / 200 = <b>16.500</b>. Jika harga Rp20.000: TR = 4.000.000, laba = <b>Rp700.000</b>.",
+   "title": "Contoh A (usaha keripik, 200 bungkus):",
+   "gap": 0.0
+  },
+  {
+   "type": "callout",
+   "variant": "tip",
+   "text": "TFC = 500. Q = 10: TC = 700; Q = 20: TC = 850; Q = 30: TC = 1.050. AC = TC/Q: 70, 42,5, 35. MC: dari Q 0 ke 10 = (700 - 500)/10 = 20; 10 ke 20 = (850 - 700)/10 = 15; 20 ke 30 = (1.050 - 850)/10 = 20.",
+   "title": "Contoh B (tabel biaya, dalam ribu rupiah):",
+   "gap": 0.0
+  },
+  {
+   "type": "page_break"
+  },
+  {
+   "type": "band",
+   "text": "SOAL LATIHAN EKONOMI",
+   "subtitle": "10 PG + 5 esai, sesuai pola kisi-kisi. Kerjakan dulu, baru cek kunci.",
+   "fill": null,
+   "gap": -0.0
+  },
+  {
+   "type": "questions",
+   "items": [
+    {
+     "n": "1.",
+     "q": "Pak Budi punya lahan terbatas. Ia memilih menanam cabai karena harga jualnya tinggi dan memakai bibit unggul agar biaya lebih hemat. Tindakan ini mencerminkan ...",
+     "opts": [
+      "A. prinsip ekonomi (pengorbanan kecil, hasil besar) dan motif mencari keuntungan",
+      "B. motif kekuasaan dan prinsip sosial",
+      "C. motif sosial dan prinsip kelangkaan",
+      "D. prinsip politik dan motif harga diri",
+      "E. motif penghargaan dan prinsip budaya"
+     ]
+    },
+    {
+     "n": "2.",
+     "q": "Tiara menyisihkan uang untuk asuransi pendidikan. Kebutuhan ini menurut waktu pemenuhannya adalah kebutuhan ...",
+     "opts": [
+      "A. sekarang",
+      "B. jasmani",
+      "C. kolektif",
+      "D. masa depan",
+      "E. tersier"
+     ]
+    },
+    {
+     "n": "3.",
+     "q": "Tokoh yang menulis <i>The Wealth of Nations</i> dan dikenal dengan konsep <i>invisible hand</i> adalah ...",
+     "opts": [
+      "A. Karl Marx",
+      "B. John M. Keynes",
+      "C. Adam Smith",
+      "D. Thomas Malthus",
+      "E. Mohammad Hatta"
+     ]
+    },
+    {
+     "n": "4.",
+     "q": "Rumah tangga menyediakan tenaga kerja bagi perusahaan dan menerima upah. Dalam peran ini, rumah tangga berfungsi sebagai ...",
+     "opts": [
+      "A. produsen barang",
+      "B. pemilik faktor produksi",
+      "C. pembuat kebijakan",
+      "D. eksportir",
+      "E. lembaga keuangan"
+     ]
+    },
+    {
+     "n": "5.",
+     "q": "Pabrik sepatu menjual ke grosir, grosir menjual ke pengecer, dan pengecer menjual ke konsumen. Saluran distribusi ini adalah ...",
+     "opts": [
+      "A. saluran langsung",
+      "B. saluran semi langsung",
+      "C. saluran subsidi",
+      "D. saluran ekspor",
+      "E. saluran tidak langsung"
+     ]
+    },
+    {
+     "n": "6.",
+     "q": "Rani menerima uang saku Rp1.000.000. Langkah yang paling sesuai skala prioritas literasi keuangan adalah ...",
+     "opts": [
+      "A. membayar kebutuhan pokok, menyisihkan tabungan, lalu membelanjakan keinginan",
+      "B. membeli gawai baru dulu, baru kebutuhan pokok",
+      "C. berutang untuk hiburan",
+      "D. menghabiskan semua untuk hiburan",
+      "E. tidak mencatat pengeluaran"
+     ]
+    },
+    {
+     "n": "7.",
+     "q": "Sebuah toko roti menambah produk kue kering dan minuman. Cara perluasan produksi ini adalah ...",
+     "opts": [
+      "A. intensifikasi",
+      "B. ekstensifikasi",
+      "C. diversifikasi",
+      "D. spesialisasi",
+      "E. rasionalisasi"
+     ]
+    }
+   ],
+   "gap": 8.21
+  },
+  {
+   "type": "page_break"
+  },
+  {
+   "type": "questions",
+   "items": [
+    {
+     "n": "8.",
+     "q": "Di suatu negara, pemerintah merencanakan produksi dan distribusi, dan sumber daya dimiliki negara. Sistem ekonominya adalah ...",
+     "opts": [
+      "A. sistem ekonomi pasar",
+      "B. sistem ekonomi terpusat",
+      "C. sistem ekonomi tradisional",
+      "D. sistem ekonomi liberal",
+      "E. sistem ekonomi syariah murni"
+     ]
+    },
+    {
+     "n": "9.",
+     "q": "Pak Anto membudidayakan ikan lele di kolam, Pak Budi menangkap ikan di laut, Bu Citra menambang pasir. Yang termasuk usaha agraris adalah ...",
+     "opts": [
+      "A. Pak Budi",
+      "B. Bu Citra",
+      "C. Pak Budi dan Bu Citra",
+      "D. Pak Anto",
+      "E. ketiganya"
+     ]
+    },
+    {
+     "n": "10.",
+     "q": "Seorang montir memperoleh keahlian lewat kursus dan pengalaman di bengkel. Ia termasuk tenaga kerja ...",
+     "opts": [
+      "A. terdidik",
+      "B. terlatih",
+      "C. tidak terdidik",
+      "D. tidak terlatih",
+      "E. kasar"
+     ]
+    }
+   ],
+   "gap": 2.21
+  },
+  {
+   "type": "h2",
+   "text": "Esai",
+   "gap": 9.55
+  },
+  {
+   "type": "questions",
+   "items": [
+    {
+     "n": "11.",
+     "q": "Pak Tono memiliki lahan 1 hektar. Padi menghasilkan Rp15 juta, jagung Rp12 juta, dan kedelai Rp9 juta per musim. Tentukan biaya peluang jika ia memilih padi, dan jika ia memilih jagung. Jelaskan.",
+     "opts": []
+    },
+    {
+     "n": "12.",
+     "q": "Perhatikan tabel produk total (TP) berdasarkan tenaga kerja (L): L = 1, 2, 3, 4, 5, 6, 7, 8 menghasilkan TP = 10, 25, 45, 60, 70, 75, 75, 70. (a) Hitung produk marginal tiap tenaga kerja. (b) Kapan hukum hasil menurun mulai berlaku? (c) Kapan produk total maksimum? (d) Apa kesimpulannya?",
+     "opts": []
+    },
+    {
+     "n": "13.",
+     "q": "Usaha keripik memproduksi 200 bungkus. Sewa tempat Rp1.000.000 dan penyusutan alat Rp500.000. Bahan baku Rp6.000, upah Rp2.000, kemasan Rp1.000 per bungkus. Hitung TFC, TVC, TC, AC, dan laba jika harga jual Rp20.000 per bungkus.",
+     "opts": []
+    },
+    {
+     "n": "14.",
+     "q": "Sebuah usaha punya TFC = Rp800.000. Pada Q = 100, TVC = Rp1.200.000; pada Q = 200, TVC = Rp2.000.000. Hitung TC dan AC pada kedua tingkat produksi, serta MC dari Q = 100 ke Q = 200.",
+     "opts": []
+    },
+    {
+     "n": "15.",
+     "q": "Jelaskan circular flow diagram dua sektor (rumah tangga dan perusahaan) dan sebutkan aliran riil dan aliran uangnya.",
+     "opts": []
+    }
+   ],
+   "gap": 6.05
+  },
+  {
+   "type": "page_break"
+  },
+  {
+   "type": "band",
+   "text": "KUNCI DAN PEMBAHASAN EKONOMI",
+   "subtitle": null,
+   "fill": null,
+   "gap": -0.0
+  },
+  {
+   "type": "p",
+   "text": "<b>Kunci PG:</b> 1-A 2-D 3-C 4-B 5-E 6-A 7-C 8-B 9-D 10-B",
+   "gap": 6.21
+  },
+  {
+   "type": "table",
+   "widths": [
+    0.069,
+    0.931
+   ],
+   "header": [
+    "No",
+    "Alasan singkat"
+   ],
+   "rows": [
+    [
+     "1",
+     "Hemat dan hasil besar = prinsip ekonomi; mencari harga jual tinggi = motif keuntungan."
+    ],
+    [
+     "2",
+     "Asuransi pendidikan untuk masa depan = kebutuhan masa depan."
+    ],
+    [
+     "3",
+     "The Wealth of Nations dan invisible hand = Adam Smith."
+    ],
+    [
+     "4",
+     "Penyedia tenaga kerja = pemilik faktor produksi."
+    ],
+    [
+     "5",
+     "Dua perantara (grosir dan pengecer) = saluran tidak langsung."
+    ],
+    [
+     "6",
+     "Pokok dulu, tabungan, lalu keinginan."
+    ],
+    [
+     "7",
+     "Menambah jenis produk = diversifikasi."
+    ],
+    [
+     "8",
+     "Negara menentukan produksi dan memiliki sumber daya = terpusat."
+    ],
+    [
+     "9",
+     "Membudidayakan lele = agraris; menangkap ikan dan menambang = ekstraktif."
+    ],
+    [
+     "10",
+     "Keahlian dari kursus dan pengalaman = terlatih."
+    ]
+   ],
+   "size": 8.6,
+   "leading": 11.6,
+   "row_heights": [
+    17.6,
+    17.6,
+    17.6,
+    17.6,
+    17.6,
+    17.6,
+    17.6,
+    17.6,
+    17.6,
+    17.6,
+    17.6
+   ],
+   "gap": -2.21
+  },
+  {
+   "type": "h3",
+   "text": "Model jawaban esai",
+   "gap": 7.31
+  },
+  {
+   "type": "h3",
+   "text": "11. Biaya peluang",
+   "gap": 4.0
+  },
+  {
+   "type": "p",
+   "text": "Biaya peluang = nilai alternatif <b>terbaik</b> yang dikorbankan. Memilih <b>padi</b> (Rp15 juta): alternatif terbaik yang ditinggalkan adalah jagung, jadi biaya peluang = <b>Rp12 juta</b>. Memilih <b>jagung</b> (Rp12 juta): alternatif terbaik adalah padi, jadi biaya peluang = <b>Rp15 juta</b>.",
+   "gap": -0.1
+  },
+  {
+   "type": "h3",
+   "text": "12. Hukum hasil menurun",
+   "gap": 5.1
+  },
+  {
+   "type": "p",
+   "text": "(a) MP = perubahan TP: 10, 15 (25-10), 20 (45-25), 15 (60-45), 10, 5, 0, -5. (b) Berlaku mulai <b>tenaga kerja ke-4</b>, karena MP turun dari 20 ke 15. (c) TP maksimum = <b>75</b> pada L = 6 dan 7 (MP = 0 pada L = 7). (d) Menambah satu faktor produksi variabel sementara faktor lain tetap membuat tambahan hasil makin kecil, bahkan negatif (TP turun pada L = 8).",
+   "gap": -0.1
+  },
+  {
+   "type": "h3",
+   "text": "13. Biaya produksi keripik",
+   "gap": 18.1
+  },
+  {
+   "type": "p",
+   "text": "TFC = 1.000.000 + 500.000 = <b>1.500.000</b>. Biaya variabel per bungkus = 6.000 + 2.000 + 1.000 = 9.000. TVC = 9.000 x 200 = <b>1.800.000</b>. TC = 1.500.000 + 1.800.000 = <b>3.300.000</b>. AC = 3.300.000 / 200 = <b>Rp16.500</b>. TR = 20.000 x 200 = 4.000.000. Laba = 4.000.000 - 3.300.000 = <b>Rp700.000</b>.",
+   "gap": -0.1
+  },
+  {
+   "type": "h3",
+   "text": "14. TC, AC, MC",
+   "gap": 18.1
+  },
+  {
+   "type": "p",
+   "text": "Q = 100: TC = 800.000 + 1.200.000 = <b>2.000.000</b>; AC = 2.000.000 / 100 = <b>20.000</b>. Q = 200: TC = 800.000 + 2.000.000 = <b>2.800.000</b>; AC = 2.800.000 / 200 = <b>14.000</b>. MC = (2.800.000 - 2.000.000) / (200 - 100) = 800.000 / 100 = <b>Rp8.000</b> per unit.",
+   "gap": -0.1
+  },
+  {
+   "type": "h3",
+   "text": "15. Circular flow dua sektor",
+   "gap": 5.1
+  },
+  {
+   "type": "p",
+   "text": "<b>Aliran riil:</b> rumah tangga memberikan faktor produksi (tenaga kerja, tanah, modal, skill) ke perusahaan lewat <b>pasar faktor produksi</b>; perusahaan memberikan barang dan jasa ke rumah tangga lewat <b>pasar barang dan jasa</b>. <b>Aliran uang:</b> perusahaan membayar balas jasa (upah, sewa, bunga, laba) ke rumah tangga; rumah tangga membayar pengeluaran konsumsi ke perusahaan. Pendapatan perusahaan dari konsumsi menjadi dasar membayar balas jasa, sehingga aliran berputar terus.",
+   "gap": -0.1
+  },
+  {
+   "type": "page_break"
+  },
+  {
+   "type": "band",
+   "text": "CATATAN KESALAHAN + CHECKLIST PAGI",
+   "subtitle": "Tulis soal yang salah di sini. Inilah yang dibaca ulang besok pagi.",
+   "fill": "#111827",
+   "gap": -0.0
+  },
+  {
+   "type": "filltable",
+   "widths": [
+    0.1494,
+    0.1379,
+    0.3448,
+    0.3678
+   ],
+   "header": [
+    "Mapel",
+    "No. soal",
+    "Kenapa salah?",
+    "Cara yang benar"
+   ],
+   "rows": [
+    [
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     ""
+    ]
+   ],
+   "size": 8.6,
+   "leading": 11.6,
+   "row_heights": [
+    17.6,
+    22.0,
+    22.0,
+    22.0,
+    22.0,
+    22.0,
+    22.0,
+    22.0,
+    22.0,
+    22.0,
+    22.0,
+    22.0,
+    22.0
+   ],
+   "gap": 6.0
+  },
+  {
+   "type": "callout",
+   "variant": "success",
+   "title": "Checklist pagi hari H",
+   "items": [
+    "Sarapan, minum air, bawa alat tulis dan kalkulator jika diizinkan.",
+    "Hafal: What-How-For whom; prinsip dan motif ekonomi; Adam Smith (invisible hand), Keynes (makro), Ricardo, Malthus; 4 pelaku ekonomi; saluran langsung, semi, tidak langsung; skala prioritas keuangan; 5 cara perluasan produksi.",
+    "Hafal juga: sistem ekonomi (tradisional, pasar, terpusat, campuran); ekstraktif vs agraris; tenaga kerja terdidik, terlatih, tidak terdidik.",
+    "Hitungan: biaya peluang = alternatif terbaik; MP dari tabel; TC = TFC + TVC; AC = TC/Q; MC = perubahan TC / perubahan Q; laba = TR - TC.",
+    "Tenang, kerjakan yang mudah dulu, jangan kosongkan esai."
+   ],
+   "gap": 8.0
+  },
+  {
+   "type": "p",
+   "text": "<i>Semangat susulannya!</i>",
+   "gap": 10.21
+  }
+ ]
+}

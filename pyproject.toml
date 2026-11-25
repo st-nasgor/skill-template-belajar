@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "studypack"
+version = "1.0.0"
+description = "Reusable template for Indonesian school study-pack PDFs (ReportLab + DOCX)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "study-pack-template contributors" }]
+keywords = ["pdf", "reportlab", "docx", "school", "study-pack", "indonesia"]
+dependencies = [
+    "reportlab>=4.0",
+    "pymupdf>=1.24",
+    "python-docx>=1.1",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+# docx_agent_kit is vendored/installed separately; see README.
+
+[project.scripts]
+studypack = "studypack.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+studypack = ["fonts/*.ttf"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

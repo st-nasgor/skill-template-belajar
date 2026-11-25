@@ -1,0 +1,1717 @@
+{
+ "meta": {
+  "title": "PAKET KILAT KIMIA - PSAS GANJIL",
+  "subtitle": "Kelas X | 35 soal: PG, PG kompleks, benar-salah, menjodohkan, uraian",
+  "footer": "Paket Kilat Kimia PSAS Ganjil - Kelas X",
+  "theme": "teal",
+  "page_word": "Hal."
+ },
+ "blocks": [
+  {
+   "type": "band",
+   "text": "PAKET KILAT KIMIA - PSAS GANJIL",
+   "subtitle": "Kelas X | 35 soal: PG, PG kompleks, benar-salah, menjodohkan, uraian",
+   "fill": null,
+   "gap": -0.0
+  },
+  {
+   "type": "p",
+   "text": "Format sama seperti paket sebelumnya: <b>ringkasan + langkah menjawab</b>, <b>soal latihan</b> untuk tiap bentuk soal, lalu <b>kunci dan pembahasan</b>. Baca ringkasan, langsung kerjakan soal, baru cocokkan dengan kunci.",
+   "gap": 8.21
+  },
+  {
+   "type": "h2",
+   "text": "Peta kisi-kisi PSAS",
+   "gap": 9.55
+  },
+  {
+   "type": "table",
+   "widths": [
+    0.1379,
+    0.0919,
+    0.5057,
+    0.2644
+   ],
+   "header": [
+    "Bentuk",
+    "No. soal",
+    "Materi",
+    "Cara menjawab"
+   ],
+   "rows": [],
+   "size": 8.0,
+   "leading": 11.0,
+   "row_heights": [
+    28.0
+   ],
+   "gap": 0.84
+  },
+  {
+   "type": "p",
+   "text": "<b>PG</b> (14 soal)1-14Hakikat kimia, unsur dan senyawa, cabang, labu ukur,Satu jawaban benar",
+   "size": 8.0,
+   "leading": 11.5,
+   "gap": 4.92
+  },
+  {
+   "type": "p",
+   "text": "metode ilmiah, variabel, konfigurasi dan letak unsur, model atom, partikel, isotop/isobar/isoton, bilangan kuantum, sifat periodik",
+   "size": 8.0,
+   "leading": 11.5,
+   "gap": -0.5
+  },
+  {
+   "type": "table",
+   "widths": [
+    0.1379,
+    0.0919,
+    0.5057,
+    0.2644
+   ],
+   "header": null,
+   "rows": [
+    [
+     "PGK (4 soal)",
+     "15-18",
+     "Peran kimia (pertanian, lingkungan, farmasi), K3 lab, hubungan antarspesies, sifat periodik",
+     "Pilih semua yang benar. Periksa tiap opsi satu per satu"
+    ],
+    [
+     "BS (9 soal)",
+     "19-27",
+     "Variabel, identitas unsur, jari-jari periode, luas permukaan, alat larutan, perubahan fisika/ kimia, model atom, partikel dan golongan B, konfigurasi transisi",
+     "Tentukan Benar/ Salah tiap pernyataan"
+    ],
+    [
+     "MJDK (3 soal)",
+     "28-30",
+     "Metode ilmiah, simbol bahaya, konfigurasi dan letak/ sifat periodik",
+     "Jodohkan pernyataan kiri dengan kanan"
+    ],
+    [
+     "UR (5 soal)",
+     "31-35",
+     "Rancangan penyelidikan, risiko korosif dan K3, hamburan alfa Rutherford, konfigurasi dan bilangan kuantum, konfigurasi ion",
+     "Tulis langkah dan alasan; jangan dikosongkan"
+    ]
+   ],
+   "size": 8.0,
+   "leading": 11.0,
+   "row_heights": [
+    39.0,
+    39.0,
+    28.0,
+    39.0
+   ],
+   "gap": 11.08
+  },
+  {
+   "type": "callout",
+   "variant": "note",
+   "title": "Strategi nilai maksimal",
+   "items": [
+    "<b>Soal hitungan atom dan konfigurasi:</b> tulis p, n, e dalam tabel kecil, lalu konfigurasi subkulit. Hampir separuh soal bergantung pada ini.",
+    "<b>PGK:</b> jangan berhenti di satu opsi benar. Cek semua opsi.",
+    "<b>BS:</b> satu kata bisa membalik arti (naik/ turun, kiri/ kanan, bebas/ terikat). Baca teliti.",
+    "<b>Uraian:</b> tulis langkah, istilah tepat, dan simpulan. Nilai diberi per langkah."
+   ],
+   "gap": 6.0
+  },
+  {
+   "type": "callout",
+   "variant": "info",
+   "text": "ini kisi-kisi PSAS (akhir semester) yang lebih luas dari kisi-kisi sebelumnya: ada <b>konfigurasi subkulit (Aufbau), bilangan kuantum, golongan B, dan sifat periodik</b>. Soal latihan buatanku, jadi soal asli bisa berbeda. Fokus ke caranya.",
+   "title": "Catatan:",
+   "gap": 6.0
+  },
+  {
+   "type": "page_break"
+  },
+  {
+   "type": "band",
+   "text": "RINGKASAN 1: HAKIKAT ILMU KIMIA DAN LABORATORIUM",
+   "subtitle": null,
+   "fill": null,
+   "gap": -0.0
+  },
+  {
+   "type": "h2",
+   "text": "1. Pengertian, Klasifikasi Materi, dan Cabang Kimia",
+   "gap": 11.76
+  },
+  {
+   "type": "bullets",
+   "items": [
+    "<b>Ilmu kimia</b> = ilmu yang mempelajari <b>komposisi, struktur, sifat, perubahan materi, dan energi yang menyertai perubahan</b>."
+   ],
+   "gap": 3.05
+  },
+  {
+   "type": "table",
+   "widths": [
+    0.1494,
+    0.5287,
+    0.3218
+   ],
+   "header": [
+    "Materi",
+    "Ciri",
+    "Contoh"
+   ],
+   "rows": [
+    [
+     "Unsur",
+     "Zat tunggal, tidak dapat diuraikan lagi dengan reaksi kimia biasa; tersusun dari satu jenis atom",
+     "Fe, Au, C, O, S 28"
+    ],
+    [
+     "Senyawa",
+     "Gabungan dua unsur atau lebih dengan perbandingan tetap; dapat diuraikan",
+     "HO, NaCl, CO, CHO 226126"
+    ],
+    [
+     "Campuran",
+     "Gabungan zat tanpa perbandingan tetap; homogen atau heterogen",
+     "Udara, air garam, pasir + air"
+    ]
+   ],
+   "size": 8.4,
+   "leading": 11.4,
+   "row_heights": [
+    17.4,
+    28.8,
+    28.8,
+    28.8
+   ],
+   "gap": -1.21
+  },
+  {
+   "type": "p",
+   "text": "<b>Cabang kimia:</b> analitik (identifikasi dan kadar zat), <b>organik</b> (senyawa karbon, mis. hidrokarbon, etanol), anorganik (unsur dan senyawa non-karbon), fisik (energi dan laju reaksi), biokimia (reaksi dalam makhluk hidup).",
+   "gap": 2.21
+  },
+  {
+   "type": "bullets",
+   "items": [
+    "<b>Peran kimia: pertanian</b> (pupuk, pestisida), <b>lingkungan</b> (pengolahan limbah, air bersih, pemantauan polusi), <b>farmasi</b> (sintesis dan formulasi obat, vaksin)."
+   ],
+   "gap": 0.0
+  },
+  {
+   "type": "h2",
+   "text": "2. Perubahan Fisika dan Kimia",
+   "gap": 9.55
+  },
+  {
+   "type": "bullets",
+   "items": [
+    "<b>Fisika:</b> tidak terbentuk zat baru (es mencair, gula larut, air menguap). <b>Kimia:</b> terbentuk zat baru, ditandai <b>gas, endapan, perubahan warna permanen, perubahan suhu, cahaya/ nyala, bau baru</b> (besi berkarat, susu basi, kayu dibakar)."
+   ],
+   "gap": 3.05
+  },
+  {
+   "type": "h2",
+   "text": "3. Alat Laboratorium dan Ketelitian",
+   "gap": 9.55
+  },
+  {
+   "type": "table",
+   "widths": [
+    0.1954,
+    0.6322,
+    0.1724
+   ],
+   "header": [
+    "Alat",
+    "Fungsi",
+    "Ketelitian"
+   ],
+   "rows": [
+    [
+     "Labu ukur",
+     "Menetapkan volume larutan akhir secara teliti (membuat larutan dengan konsentrasi tertentu)",
+     "Tinggi"
+    ],
+    [
+     "Pipet volumetrik",
+     "Mengambil volume tepat (mis. 10,00 mL)",
+     "Tinggi"
+    ],
+    [
+     "Gelas ukur",
+     "Mengukur volume cairan",
+     "Sedang"
+    ],
+    [
+     "Gelas beker",
+     "Wadah, melarutkan, memanaskan; volume hanya perkiraan",
+     "Rendah"
+    ],
+    [
+     "Neraca",
+     "Menimbang massa zat",
+     "-"
+    ],
+    [
+     "Corong, erlenmeyer, buret",
+     "Memindahkan cairan, wadah titrasi, titrasi",
+     "-"
+    ]
+   ],
+   "size": 8.2,
+   "leading": 11.2,
+   "row_heights": [
+    17.2,
+    28.4,
+    17.2,
+    17.2,
+    17.2,
+    17.2,
+    28.4
+   ],
+   "gap": 0.84
+  },
+  {
+   "type": "callout",
+   "variant": "teal",
+   "text": "timbang padatan dengan <b>neraca</b>, larutkan dalam <b>gelas beker</b> dengan akuades, pindahkan lewat <b>corong</b> ke <b>labu ukur</b>, tambah akuades hingga <b>tanda batas</b>, kocok.",
+   "title": "Prosedur membuat larutan NaOH:",
+   "gap": -0.0
+  },
+  {
+   "type": "h2",
+   "text": "4. Metode Ilmiah dan Variabel",
+   "gap": 11.76
+  },
+  {
+   "type": "p",
+   "text": "<b>Urutan (sesuai kisi-kisi):</b> observasi, perumusan masalah, penyusunan dasar teori, hipotesis, <b>penentuan variabel</b>, langkah kerja, eksperimen, analisis data, kesimpulan.",
+   "gap": 3.05
+  },
+  {
+   "type": "table",
+   "widths": [
+    0.1379,
+    0.2874,
+    0.5747
+   ],
+   "header": [
+    "Variabel",
+    "Artinya",
+    "Contoh: luas permukaan dan laju reaksi (tablet antasida)"
+   ],
+   "rows": [
+    [
+     "Bebas",
+     "Yang diubah peneliti",
+     "Ukuran tablet (utuh vs serbuk) = luas permukaan"
+    ],
+    [
+     "Terikat",
+     "Yang diamati, dipengaruhi variabel bebas",
+     "Waktu tablet larut (laju reaksi)"
+    ],
+    [
+     "Kontrol",
+     "Yang dijaga sama",
+     "Jenis dan massa tablet, volume dan suhu air"
+    ]
+   ],
+   "size": 8.4,
+   "leading": 11.4,
+   "row_heights": [
+    17.4,
+    17.4,
+    28.8,
+    17.4
+   ],
+   "gap": -2.21
+  },
+  {
+   "type": "p",
+   "text": "banyak, sehingga <b>laju reaksi makin cepat</b>. Hipotesis: \"Jika luas permukaan makin besar, maka laju reaksi makin cepat.\"",
+   "gap": 15.21
+  },
+  {
+   "type": "page_break"
+  },
+  {
+   "type": "h2",
+   "text": "5. Keselamatan dan Kesehatan Kerja (K3) Laboratorium",
+   "gap": 2.76
+  },
+  {
+   "type": "table",
+   "widths": [
+    0.1954,
+    0.3678,
+    0.4368
+   ],
+   "header": [
+    "Simbol",
+    "Arti",
+    "Pencegahan"
+   ],
+   "rows": [
+    [
+     "Korosif",
+     "Merusak kulit, mata, dan logam (asam sulfat pekat, NaOH)",
+     "Sarung tangan, kacamata, jas lab; jangan kena kulit/ mata"
+    ],
+    [
+     "Toksik (tengkorak)",
+     "Berbahaya jika terhirup, tertelan, atau kontak kulit",
+     "Lemari asam, masker, jangan dihirup"
+    ],
+    [
+     "Mudah terbakar (api)",
+     "Cairan/ gas mudah menyala (aseton, etanol)",
+     "Jauhkan dari api dan panas; wadah tertutup"
+    ],
+    [
+     "Iritan (tanda seru)",
+     "Iritasi kulit, mata, saluran napas",
+     "Hindari kontak, pakai APD"
+    ]
+   ],
+   "size": 8.2,
+   "leading": 11.2,
+   "row_heights": [
+    17.2,
+    28.4,
+    28.4,
+    28.4,
+    17.2
+   ],
+   "gap": 0.84
+  },
+  {
+   "type": "p",
+   "text": "<b>asam:</b> untuk zat berbau/ beruap berbahaya (HCl pekat, NH), uap dihisap keluar.",
+   "gap": 15.21
+  },
+  {
+   "type": "p",
+   "text": "3",
+   "size": 7.36,
+   "leading": 11.5,
+   "gap": -7.0
+  },
+  {
+   "type": "bullets",
+   "items": [
+    "<b>Mengencerkan asam:</b> tambahkan <b>asam ke dalam air</b> perlahan, bukan sebaliknya.",
+    "<b>Limbah:</b> pisahkan dan tampung di <b>wadah limbah berlabel</b> (asam/ basa, organik, logam berat); jangan dibuang ke wastafel."
+   ],
+   "gap": -3.5
+  },
+  {
+   "type": "callout",
+   "variant": "danger",
+   "title": "Tumpahan bahan korosif",
+   "items": [
+    "Beri tahu guru/ laboran, jauhkan orang lain, pakai APD.",
+    "Netralkan (asam dengan natrium bikarbonat), serap dengan pasir atau penyerap, kumpulkan ke wadah limbah berlabel, bersihkan, beri ventilasi.",
+    "Kena kulit atau mata: <b>bilas air mengalir</b> sekitar 15 menit dan cari bantuan medis."
+   ],
+   "gap": -1.21
+  },
+  {
+   "type": "band",
+   "text": "RINGKASAN 2: STRUKTUR ATOM",
+   "subtitle": null,
+   "fill": null,
+   "gap": -0.0
+  },
+  {
+   "type": "h2",
+   "text": "1. Perkembangan Model Atom",
+   "gap": 11.76
+  },
+  {
+   "type": "table",
+   "widths": [
+    0.1494,
+    0.4713,
+    0.3793
+   ],
+   "header": [
+    "Tokoh",
+    "Model dan ciri",
+    "Keterbatasan"
+   ],
+   "rows": [
+    [
+     "Dalton",
+     "Atom bola pejal; tidak dapat dibagi, diciptakan, atau dimusnahkan; atom unsur sama identik",
+     "Tidak menjelaskan listrik; atom ternyata punya partikel subatom"
+    ],
+    [
+     "Thomson",
+     "Roti kismis: bola bermuatan positif dengan elektron tersebar (penemu elektron, sinar katode)",
+     "Tidak menjelaskan inti atom; tidak cocok dengan hamburan alfa"
+    ],
+    [
+     "Rutherford",
+     "Atom punya inti kecil, padat, bermuatan positif; elektron mengelilingi inti; sebagian besar atom ruang kosong",
+     "Tidak menjelaskan kestabilan atom dan spektrum garis"
+    ],
+    [
+     "Bohr",
+     "Elektron di kulit/ lintasan dengan tingkat energi tertentu; pindah kulit menyerap/ memancarkan energi",
+     "Hanya cocok untuk atom hidrogen/ berelektron satu"
+    ]
+   ],
+   "size": 8.2,
+   "leading": 11.2,
+   "row_heights": [
+    17.2,
+    28.4,
+    28.4,
+    39.6,
+    39.6
+   ],
+   "gap": 0.84
+  },
+  {
+   "type": "callout",
+   "variant": "teal",
+   "title": "Percobaan hamburan alfa Rutherford (sinar alfa pada emas tipis)",
+   "items": [
+    "Sebagian besar <b>lurus</b>: atom banyak ruang kosong.",
+    "Sebagian kecil <b>dibelokkan</b>: inti bermuatan positif.",
+    "Sangat sedikit <b>dipantulkan balik</b>: inti kecil, padat, bermassa besar."
+   ],
+   "gap": 0.0
+  },
+  {
+   "type": "h2",
+   "text": "2. Partikel, Ion, dan Hubungan Antarspesies",
+   "gap": 11.76
+  },
+  {
+   "type": "callout",
+   "variant": "mint",
+   "title": "Proton = Z (identitas unsur). Neutron = A - Z. Elektron (netral) = Z.",
+   "items": [
+    "Kation (+n): e = Z - n. Anion (-n): e = Z + n.",
+    "<b>Isotop</b>: Z sama. <b>Isobar</b>: A sama. <b>Isoton</b>: neutron sama. <b>Isoelektron</b>: elektron sama.",
+    "Dua atom dengan jumlah proton sama selalu <b>unsur yang sama</b>."
+   ],
+   "gap": 0.84
+  },
+  {
+   "type": "page_break"
+  },
+  {
+   "type": "h2",
+   "text": "3. Konfigurasi Elektron: Kulit Bohr dan Subkulit (Aufbau)",
+   "gap": 2.76
+  },
+  {
+   "type": "bullets",
+   "items": [
+    "<b>Kulit Bohr:</b> K 2, L 8, M 18, N 32; kulit terluar maks 8. Elektron valensi = elektron kulit terluar. Contoh: P (15) = 2, 8, 5.",
+    "<b>Subkulit:</b> s maks 2, p maks 6, d maks 10, f maks 14 elektron.",
+    "<b>Ion positif transisi:</b> elektron dilepas dari <b>kulit terluar (4s) dulu</b>, baru 3d. Fe: [Ar] 4s2 3d6; Fe3+: [Ar] 3d5 (bukan melepas 3d dulu).",
+    "<b>Elektron tidak berpasangan</b> (aturan Hund: orbital sejenis diisi satu-satu dulu): N 2p3 = 3; O 2p4 = 2; Cl 3p5 = 1; Fe 3d6 = 4; Mn 3d5 = 5."
+   ],
+   "gap": 3.05
+  },
+  {
+   "type": "callout",
+   "variant": "mint",
+   "title": "Urutan Aufbau:",
+   "items": [
+    "1s - 2s - 2p - 3s - 3p - <b>4s - 3d</b> - 4p - 5s - 4d - 5p - 6s - 4f - 5d - 6p - 7s Contoh: S (16) = 1s2 2s2 2p6 3s2 3p4 = [Ne] 3s2 3p4; Fe (26) = [Ar] 4s2 3d6.",
+    "15110"
+   ],
+   "gap": -55.21
+  },
+  {
+   "type": "h2",
+   "text": "4. Bilangan Kuantum Elektron Terakhir",
+   "gap": 64.76
+  },
+  {
+   "type": "table",
+   "widths": [
+    0.1724,
+    0.2299,
+    0.5977
+   ],
+   "header": [
+    "Bilangan",
+    "Arti",
+    "Nilai"
+   ],
+   "rows": [
+    [
+     "n (utama)",
+     "Kulit",
+     "1, 2, 3, ... (periode)"
+    ],
+    [
+     "l (azimut)",
+     "Subkulit",
+     "s = 0, p = 1, d = 2, f = 3 (l < n)"
+    ],
+    [
+     "m (magnetik)",
+     "Orbital",
+     "-l sampai +l (p: -1, 0, +1; d: -2 sampai +2)"
+    ],
+    [
+     "s (spin)",
+     "Arah putar",
+     "+1/2 (panah atas) dahulu, lalu -1/2 (panah bawah)"
+    ]
+   ],
+   "size": 8.4,
+   "leading": 11.4,
+   "row_heights": [
+    17.4,
+    17.4,
+    17.4,
+    17.4,
+    17.4
+   ],
+   "gap": 0.84
+  },
+  {
+   "type": "p",
+   "text": "<b>Langkah:</b> (1) tulis konfigurasi, (2) ambil subkulit terakhir (n dan l), (3) gambar kotak orbital: isi panah atas dari kiri ke kanan (m dari paling negatif), lalu panah bawah, (4) baca elektron terakhir.",
+   "gap": 2.21
+  },
+  {
+   "type": "callout",
+   "variant": "teal",
+   "text": "orbital m = -1, 0, +1. Tiga elektron pertama panah atas; elektron ke-4 berpasangan di m = -1 dengan spin -1/2. Elektron terakhir: <b>n = 2, l = 1, m = -1, s = -1/2</b>. <b>Cl (3p5):</b> elektron ke-5 berpasangan di m = 0: <b>(3, 1, 0, -1/2)</b>. <b>Na (3s1): (3, 0, 0, +1/2)</b>. <b>Fe (3d6): (3, 2, -2, -1/2)</b>.",
+   "title": "Contoh O (2p4):",
+   "gap": -2.21
+  },
+  {
+   "type": "page_break"
+  },
+  {
+   "type": "band",
+   "text": "RINGKASAN 3: SISTEM PERIODIK UNSUR",
+   "subtitle": null,
+   "fill": null,
+   "gap": -0.0
+  },
+  {
+   "type": "h2",
+   "text": "1. Letak Unsur dari Konfigurasi",
+   "gap": 11.76
+  },
+  {
+   "type": "bullets",
+   "items": [
+    "<b>Periode</b> = nilai n terbesar (kulit terluar).",
+    "<b>Golongan A</b> = jumlah elektron valensi (ns + np): 1 = IA, 2 = IIA, 3 = IIIA, ... 7 = VIIA, 8 = VIIIA (gas mulia; He = 2).",
+    "<b>Golongan B (transisi)</b>: konfigurasi ns2 (n-1)dx. Jumlah ns + (n-1)d: 3 = IIIB, 4 = IVB, 5 = VB, 6 = VIB, 7 = VIIB, <b>8, 9, 10 = VIIIB</b>, 11 = IB, 12 = IIB."
+   ],
+   "gap": 3.05
+  },
+  {
+   "type": "table",
+   "widths": [
+    0.3103,
+    0.1494,
+    0.2874,
+    0.2529
+   ],
+   "header": [
+    "Konfigurasi",
+    "Periode",
+    "Golongan",
+    "Unsur"
+   ],
+   "rows": [
+    [
+     "24 [Ne] 3s 3p",
+     "3",
+     "VIA",
+     "S"
+    ],
+    [
+     "2105 [Ar] 4s 3d 4p",
+     "4",
+     "VIIA",
+     "Br (Z = 35)"
+    ],
+    [
+     "26 [Ar] 4s 3d",
+     "4",
+     "VIIIB (2 + 6 = 8)",
+     "Fe"
+    ],
+    [
+     "25 [Ar] 4s 3d",
+     "4",
+     "VIIB",
+     "Mn"
+    ],
+    [
+     "110 [Ar] 4s 3d",
+     "4",
+     "IB (1 + 10 = 11)",
+     "Cu"
+    ],
+    [
+     "210 [Ar] 4s 3d",
+     "4",
+     "IIB",
+     "Zn"
+    ]
+   ],
+   "size": 8.4,
+   "leading": 11.4,
+   "row_heights": [
+    17.4,
+    17.4,
+    17.4,
+    17.4,
+    17.4,
+    17.4,
+    17.4
+   ],
+   "gap": -1.21
+  },
+  {
+   "type": "p",
+   "text": "Blok: s (IA, IIA), p (IIIA-VIIIA), <b>d (golongan B, transisi)</b>, f (lantanida, aktinida). Nama golongan: IA alkali, IIA alkali tanah, VIIA halogen, VIIIA gas mulia.",
+   "size": 8.4,
+   "leading": 11.5,
+   "gap": 2.02
+  },
+  {
+   "type": "h2",
+   "text": "2. Sifat Periodik",
+   "gap": 9.74
+  },
+  {
+   "type": "table",
+   "widths": [
+    0.1724,
+    0.2644,
+    0.2414,
+    0.3218
+   ],
+   "header": [
+    "Sifat",
+    "Dalam satu periode (kiri ke kanan)",
+    "Dalam satu golongan (atas ke bawah)",
+    "Alasan"
+   ],
+   "rows": [
+    [
+     "Jari-jari atom",
+     "Mengecil",
+     "Membesar",
+     "Periode: muatan inti efektif naik, kulit sama. Golongan: kulit bertambah"
+    ],
+    [
+     "Energi ionisasi",
+     "Cenderung naik (anomali: Be > B, N > O, Mg > Al)",
+     "Turun",
+     "Elektron luar makin jauh, lebih mudah dilepas"
+    ],
+    [
+     "Keelektronegati fan",
+     "Naik",
+     "Turun",
+     "F paling elektronegatif"
+    ],
+    [
+     "Afinitas elektron",
+     "Cenderung makin besar (Cl tertinggi)",
+     "Cenderung turun",
+     "Kemampuan menangkap elektron"
+    ]
+   ],
+   "size": 8.0,
+   "leading": 11.0,
+   "row_heights": [
+    28.0,
+    39.0,
+    28.0,
+    28.0,
+    28.0
+   ],
+   "gap": 0.84
+  },
+  {
+   "type": "callout",
+   "variant": "mint",
+   "title": "Membaca data energi ionisasi (kJ/mol)",
+   "items": [
+    "Lonjakan besar antara dua EI berurutan menunjukkan <b>elektron valensi sudah habis</b>.",
+    "Contoh: EI1 = 738, EI2 = 1.450, <b>EI3 = 7.730</b> (lonjakan), EI4 = 10.500. Lonjakan setelah EI2 berarti <b>2 elektron valensi</b> = <b>golongan IIA</b> (Mg).",
+    "Jari-jari periode 3: Na > Mg > Al > Si > P > S > Cl. Cl paling kecil, Na paling besar."
+   ],
+   "gap": 0.0
+  },
+  {
+   "type": "page_break"
+  },
+  {
+   "type": "band",
+   "text": "SOAL LATIHAN KIMIA PSAS",
+   "subtitle": "Kerjakan dulu, baru cek kunci. Tiap bentuk soal ada polanya sendiri.",
+   "fill": null,
+   "gap": -0.0
+  },
+  {
+   "type": "h2",
+   "text": "A. Pilihan Ganda (PG, 14 soal)",
+   "gap": 11.76
+  },
+  {
+   "type": "questions",
+   "items": [
+    {
+     "n": "1.",
+     "q": "Ilmu kimia adalah ilmu yang mempelajari ...",
+     "opts": [
+      "A. gerak benda dan gaya",
+      "B. makhluk hidup dan lingkungannya",
+      "C. komposisi, struktur, sifat, perubahan materi, serta energi yang menyertai perubahan",
+      "D. bumi dan benda langit",
+      "E. hubungan antarmanusia dalam masyarakat"
+     ]
+    },
+    {
+     "n": "2.",
+     "q": "Zat berikut yang termasuk senyawa adalah ...",
+     "opts": [
+      "A. besi (Fe)",
+      "B. air (HO)"
+     ]
+    }
+   ],
+   "gap": 6.05
+  },
+  {
+   "type": "p",
+   "text": "2",
+   "size": 7.36,
+   "leading": 11.5,
+   "gap": -7.0
+  },
+  {
+   "type": "p",
+   "text": "C. oksigen (O)",
+   "gap": -4.5
+  },
+  {
+   "type": "p",
+   "text": "2",
+   "size": 7.36,
+   "leading": 11.5,
+   "gap": -7.0
+  },
+  {
+   "type": "p",
+   "text": "D. emas (Au) E. belerang (S)",
+   "gap": -4.5
+  },
+  {
+   "type": "p",
+   "text": "8",
+   "size": 7.36,
+   "leading": 11.5,
+   "gap": 6.0
+  },
+  {
+   "type": "questions",
+   "items": [
+    {
+     "n": "3.",
+     "q": "Penelitian tentang struktur dan reaksi senyawa karbon seperti etanol dan asam asetat termasuk cabang ...",
+     "opts": [
+      "A. kimia analitik",
+      "B. kimia anorganik",
+      "C. kimia fisik",
+      "D. kimia organik",
+      "E. biokimia"
+     ]
+    },
+    {
+     "n": "4.",
+     "q": "Untuk menetapkan volume akhir 250 mL larutan NaCl secara teliti digunakan ...",
+     "opts": [
+      "A. labu ukur",
+      "B. gelas beker",
+      "C. gelas ukur",
+      "D. erlenmeyer",
+      "E. corong"
+     ]
+    },
+    {
+     "n": "5.",
+     "q": "Setelah menyusun hipotesis, langkah metode ilmiah berikutnya adalah ...",
+     "opts": [
+      "A. melakukan eksperimen",
+      "B. menarik kesimpulan",
+      "C. menganalisis data",
+      "D. merumuskan masalah",
+      "E. menentukan variabel penelitian"
+     ]
+    },
+    {
+     "n": "6.",
+     "q": "Pada percobaan pengaruh suhu air terhadap kecepatan larutnya gula, variabel terikatnya adalah ...",
+     "opts": [
+      "A. suhu air",
+      "B. waktu gula larut",
+      "C. volume air",
+      "D. massa gula",
+      "E. jenis gelas"
+     ]
+    },
+    {
+     "n": "7.",
+     "q": "Unsur X berkonfigurasi [Ne] 3s2 3p4. Letak X dalam sistem periodik adalah ...",
+     "opts": [
+      "A. periode 3, golongan IVA",
+      "B. periode 3, golongan VIIA",
+      "C. periode 3, golongan VIA",
+      "D. periode 2, golongan VIA",
+      "E. periode 4, golongan IVA"
+     ]
+    }
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "page_break"
+  },
+  {
+   "type": "questions",
+   "items": [
+    {
+     "n": "8.",
+     "q": "Pernyataan yang sesuai dengan model atom Bohr adalah ...",
+     "opts": [
+      "A. atom adalah bola pejal tak dapat dibagi",
+      "B. elektron tersebar dalam bola positif",
+      "C. atom tidak memiliki inti",
+      "D. elektron mengelilingi inti pada kulit dengan tingkat energi tertentu",
+      "E. elektron bergerak bebas tanpa lintasan"
+     ]
+    },
+    {
+     "n": "9.",
+     "q": "Ion Fe3+ (Z = 26, A = 56) memiliki jumlah proton, neutron, dan elektron berturut-turut ...",
+     "opts": [
+      "A. 26, 30, 29",
+      "B. 26, 30, 23",
+      "C. 23, 30, 26",
+      "D. 26, 56, 23",
+      "E. 29, 27, 26"
+     ]
+    },
+    {
+     "n": "10.",
+     "q": "Atom 40Ar (Z = 18) dan 40Ca (Z = 20) berhubungan sebagai ...",
+     "opts": [
+      "A. isobar",
+      "B. isotop",
+      "C. isoton",
+      "D. isoelektron",
+      "E. alotrop"
+     ]
+    },
+    {
+     "n": "11.",
+     "q": "Unsur dengan nomor atom 35 terletak pada ...",
+     "opts": [
+      "A. periode 3, golongan VIIA",
+      "B. periode 4, golongan VA",
+      "C. periode 4, golongan VIIA",
+      "D. periode 5, golongan VIIA",
+      "E. periode 4, golongan VIIB"
+     ]
+    },
+    {
+     "n": "12.",
+     "q": "Bilangan kuantum elektron terakhir atom O (Z = 8) adalah ...",
+     "opts": [
+      "A. n = 2, l = 1, m = +1, s = +1/2",
+      "B. n = 2, l = 0, m = 0, s = -1/2",
+      "C. n = 2, l = 1, m = 0, s = +1/2",
+      "D. n = 2, l = 1, m = -1, s = -1/2",
+      "E. n = 3, l = 1, m = -1, s = -1/2"
+     ]
+    },
+    {
+     "n": "13.",
+     "q": "Energi ionisasi suatu unsur (kJ/mol): EI = 738; EI = 1.450; EI = 7.730; EI = 10.500. Unsur tersebut",
+     "opts": []
+    }
+   ],
+   "gap": 2.21
+  },
+  {
+   "type": "p",
+   "text": "1234",
+   "size": 7.36,
+   "leading": 11.5,
+   "gap": -7.0
+  },
+  {
+   "type": "p",
+   "text": "berada pada golongan ...",
+   "gap": -4.5
+  },
+  {
+   "type": "p",
+   "text": "A. IA B. IIIA C. IVA D. VIIIA E. IIA",
+   "gap": 2.0
+  },
+  {
+   "type": "questions",
+   "items": [
+    {
+     "n": "14.",
+     "q": "Di antara Na, Mg, Al, dan Cl (periode 3), jari-jari atom paling kecil dimiliki oleh ...",
+     "opts": [
+      "A. Cl",
+      "B. Na",
+      "C. Mg",
+      "D. Al",
+      "E. semuanya sama"
+     ]
+    }
+   ],
+   "gap": 58.0
+  },
+  {
+   "type": "h2",
+   "text": "B. Pilihan Ganda Kompleks (PGK): pilih semua yang benar",
+   "gap": 9.55
+  },
+  {
+   "type": "questions",
+   "items": [
+    {
+     "n": "15.",
+     "q": "Pilih <b>semua</b> kegiatan yang menunjukkan peran ilmu kimia di bidang pertanian, lingkungan, atau farmasi:",
+     "opts": [
+      "A. Pembuatan pupuk NPK",
+      "B. Pengolahan limbah cair industri",
+      "C. Sintesis parasetamol",
+      "D. Menghitung luas lahan pertanian",
+      "E. Menentukan jarak antarplanet"
+     ]
+    }
+   ],
+   "gap": 6.05
+  },
+  {
+   "type": "page_break"
+  },
+  {
+   "type": "questions",
+   "items": [
+    {
+     "n": "16.",
+     "q": "Pilih <b>semua</b> tindakan yang benar saat bekerja dengan HCl pekat di laboratorium:",
+     "opts": [
+      "A. Bekerja di lemari asam",
+      "B. Memakai jas lab, kacamata, dan sarung tangan",
+      "C. Mencium uap HCl untuk memastikan baunya",
+      "D. Menuang limbah asam ke wastafel",
+      "E. Mengencerkan dengan menambahkan asam ke dalam air perlahan"
+     ]
+    },
+    {
+     "n": "17.",
+     "q": "Perhatikan spesies: P = 23Na+, Q = 24Mg2+, R = 20Ne, T = 19F-. Pilih <b>semua</b> pernyataan yang",
+     "opts": []
+    }
+   ],
+   "gap": 2.21
+  },
+  {
+   "type": "p",
+   "text": "1112109",
+   "size": 7.36,
+   "leading": 11.5,
+   "gap": -7.0
+  },
+  {
+   "type": "p",
+   "text": "benar:",
+   "gap": -4.5
+  },
+  {
+   "type": "p",
+   "text": "A. P, Q, R, dan T isoelektron B. P dan Q isoton C. Q adalah kation dan T adalah anion D. R dan T isobar E. P dan Q isobar",
+   "gap": 2.0
+  },
+  {
+   "type": "questions",
+   "items": [
+    {
+     "n": "18.",
+     "q": "Pilih <b>semua</b> pernyataan sifat periodik yang benar:",
+     "opts": [
+      "A. Jari-jari atom dalam satu periode makin kecil dari kiri ke kanan",
+      "B. Energi ionisasi dalam satu golongan makin besar ke bawah",
+      "C. Fluorin memiliki keelektronegatifan terbesar",
+      "D. Jari-jari atom dalam satu golongan makin besar ke bawah",
+      "E. Keelektronegatifan dalam satu golongan makin besar ke bawah"
+     ]
+    }
+   ],
+   "gap": 45.0
+  },
+  {
+   "type": "h2",
+   "text": "C. Benar/ Salah (BS): tentukan tiap pernyataan",
+   "gap": 9.55
+  },
+  {
+   "type": "table",
+   "widths": [
+    0.069,
+    0.7241,
+    0.1035,
+    0.1034
+   ],
+   "header": [
+    "No",
+    "Pernyataan",
+    "Benar",
+    "Salah"
+   ],
+   "rows": [
+    [
+     "19",
+     "Pada percobaan pengaruh konsentrasi garam terhadap laju korosi paku, konsentrasi garam adalah variabel terikat.",
+     "",
+     ""
+    ],
+    [
+     "20",
+     "Dua atom dengan jumlah proton sama selalu merupakan unsur yang sama.",
+     "",
+     ""
+    ],
+    [
+     "21",
+     "Dalam periode 3, jari-jari atom Na lebih kecil daripada Cl.",
+     "",
+     ""
+    ],
+    [
+     "22",
+     "Tablet yang dihancurkan larut lebih cepat daripada tablet utuh karena luas permukaannya lebih besar.",
+     "",
+     ""
+    ],
+    [
+     "23",
+     "Pipet volumetrik lebih teliti daripada gelas ukur untuk mengambil 10,00 mL larutan.",
+     "",
+     ""
+    ],
+    [
+     "24",
+     "Susu yang menjadi asam dan berbau menyengat adalah perubahan fisika.",
+     "",
+     ""
+    ],
+    [
+     "25",
+     "Model atom Thomson menyatakan atom memiliki inti padat bermuatan positif.",
+     "",
+     ""
+    ],
+    [
+     "26",
+     "26 Unsur berkonfigurasi [Ar] 4s 3d terletak pada periode 4 golongan VIIIB.",
+     "",
+     ""
+    ],
+    [
+     "27",
+     "29 Konfigurasi Cu (Z = 29) hasil pengamatan adalah [Ar] 4s 3d.",
+     "",
+     ""
+    ]
+   ],
+   "size": 8.2,
+   "leading": 11.2,
+   "row_heights": [
+    17.2,
+    28.4,
+    17.2,
+    17.2,
+    28.4,
+    17.2,
+    17.2,
+    17.2,
+    17.2,
+    17.2
+   ],
+   "gap": 0.84
+  },
+  {
+   "type": "h2",
+   "text": "D. Menjodohkan (MJDK)",
+   "gap": 11.76
+  },
+  {
+   "type": "questions",
+   "items": [
+    {
+     "n": "28.",
+     "q": "Jodohkan komponen metode ilmiah dengan contohnya:",
+     "opts": []
+    },
+    {
+     "n": "29.",
+     "q": "Jodohkan simbol bahaya dengan arti dan tindakannya:",
+     "opts": []
+    },
+    {
+     "n": "30.",
+     "q": "Jodohkan konfigurasi dengan letaknya:",
+     "opts": []
+    }
+   ],
+   "gap": 6.05
+  },
+  {
+   "type": "table",
+   "widths": [
+    0.2759,
+    0.069,
+    0.6552
+   ],
+   "header": [
+    "Komponen",
+    "",
+    "Contoh"
+   ],
+   "rows": [
+    [
+     "1. Rumusan masalah",
+     "",
+     "a. Waktu tablet larut dalam air"
+    ],
+    [
+     "2. Variabel bebas",
+     "",
+     "b. Bagaimana pengaruh ukuran tablet terhadap kecepatan larutnya?"
+    ],
+    [
+     "3. Variabel terikat",
+     "",
+     "c. Ukuran tablet (utuh atau serbuk)"
+    ],
+    [
+     "4. Hipotesis",
+     "",
+     "d. Semakin kecil ukuran tablet, semakin cepat larut"
+    ]
+   ],
+   "size": 8.2,
+   "leading": 11.2,
+   "row_heights": [
+    17.2,
+    17.2,
+    17.2,
+    17.2,
+    17.2
+   ],
+   "gap": -38.21
+  },
+  {
+   "type": "table",
+   "widths": [
+    0.2759,
+    0.069,
+    0.6552
+   ],
+   "header": [
+    "Simbol",
+    "",
+    "Arti dan tindakan"
+   ],
+   "rows": [
+    [
+     "1. Korosif",
+     "",
+     "a. Menimbulkan iritasi kulit/ mata; hindari kontak"
+    ],
+    [
+     "2. Toksik",
+     "",
+     "b. Jauhkan dari api dan panas"
+    ],
+    [
+     "3. Mudah terbakar",
+     "",
+     "c. Merusak kulit dan logam; pakai sarung tangan dan kacamata"
+    ],
+    [
+     "4. Iritan",
+     "",
+     "d. Berbahaya jika terhirup/ tertelan; bekerja di lemari asam"
+    ]
+   ],
+   "size": 8.2,
+   "leading": 11.2,
+   "row_heights": [
+    17.2,
+    17.2,
+    17.2,
+    17.2,
+    17.2
+   ],
+   "gap": 21.0
+  },
+  {
+   "type": "page_break"
+  },
+  {
+   "type": "table",
+   "widths": [
+    0.2759,
+    0.069,
+    0.6552
+   ],
+   "header": [
+    "Konfigurasi",
+    "",
+    "Letak"
+   ],
+   "rows": [
+    [
+     "2 1. [Ne] 3s",
+     "",
+     "a. Periode 3, golongan VIIA"
+    ],
+    [
+     "25 2. [Ne] 3s 3p",
+     "",
+     "b. Periode 4, golongan IIB"
+    ],
+    [
+     "210 3. [Ar] 4s 3d",
+     "",
+     "c. Periode 3, golongan IIA"
+    ],
+    [
+     "25 4. [Ar] 4s 3d",
+     "",
+     "d. Periode 4, golongan VIIB"
+    ]
+   ],
+   "size": 8.2,
+   "leading": 11.2,
+   "row_heights": [
+    17.2,
+    17.2,
+    17.2,
+    17.2,
+    17.2
+   ],
+   "gap": -0.0
+  },
+  {
+   "type": "h2",
+   "text": "E. Uraian (UR)",
+   "gap": 11.76
+  },
+  {
+   "type": "questions",
+   "items": [
+    {
+     "n": "31.",
+     "q": "Rancang penyelidikan sederhana: pengaruh luas permukaan tablet antasida terhadap laju reaksi dengan air. Tulis rumusan masalah, hipotesis, variabel bebas, variabel terikat, dan dua variabel kontrol.",
+     "opts": []
+    },
+    {
+     "n": "32.",
+     "q": "Seorang siswa menggunakan asam sulfat pekat bersimbol korosif. Jelaskan bahayanya, APD yang diperlukan, dan prosedur menangani tumpahan.",
+     "opts": []
+    },
+    {
+     "n": "33.",
+     "q": "Jelaskan percobaan hamburan alfa Rutherford, struktur inti atom yang disimpulkan, dan kelemahan model atom Thomson.",
+     "opts": []
+    },
+    {
+     "n": "34.",
+     "q": "Atom Cl (Z = 17) dan Na (Z = 11). Tentukan konfigurasi subkulit, bilangan kuantum elektron terakhir, periode, golongan, dan bandingkan keelektronegatifannya.",
+     "opts": []
+    },
+    {
+     "n": "35.",
+     "q": "Atom X (Z = 26, A = 56). Tentukan proton, neutron, elektron, konfigurasi subkulit atom dan ion X3+, letak periode dan golongan, serta jumlah elektron tidak berpasangan pada atom dan ion.",
+     "opts": []
+    }
+   ],
+   "gap": 6.05
+  },
+  {
+   "type": "page_break"
+  },
+  {
+   "type": "band",
+   "text": "KUNCI DAN PEMBAHASAN",
+   "subtitle": null,
+   "fill": null,
+   "gap": -0.0
+  },
+  {
+   "type": "p",
+   "text": "<b>PG:</b> 1-C 2-B 3-D 4-A 5-E 6-B 7-C 8-D 9-B 10-A 11-C 12-D 13-E 14-A",
+   "gap": 6.21
+  },
+  {
+   "type": "table",
+   "widths": [
+    0.069,
+    0.931
+   ],
+   "header": [
+    "No",
+    "Pembahasan singkat"
+   ],
+   "rows": [
+    [
+     "1",
+     "Definisi ilmu kimia: komposisi, struktur, sifat, perubahan materi, dan energi."
+    ],
+    [
+     "2",
+     "Air (HO) dua unsur bergabung = senyawa. Lainnya unsur (termasuk O dan S). 228"
+    ],
+    [
+     "3",
+     "Senyawa karbon = kimia organik."
+    ],
+    [
+     "4",
+     "Labu ukur menetapkan volume akhir secara teliti."
+    ],
+    [
+     "5",
+     "Urutan: hipotesis, lalu penentuan variabel, langkah kerja, eksperimen."
+    ],
+    [
+     "6",
+     "Yang diamati/ diukur sebagai hasil = variabel terikat (waktu larut)."
+    ],
+    [
+     "7",
+     "24 3s 3p: periode 3, elektron valensi 2 + 4 = 6, golongan VIA (S)."
+    ],
+    [
+     "8",
+     "Bohr: elektron pada kulit/ tingkat energi tertentu."
+    ],
+    [
+     "9",
+     "p = 26, n = 56 - 26 = 30, e = 26 - 3 = 23."
+    ],
+    [
+     "10",
+     "A sama (40), Z beda (18 dan 20) = isobar."
+    ],
+    [
+     "11",
+     "2105 Z = 35: [Ar] 4s 3d 4p: periode 4, 2 + 5 = 7, golongan VIIA (Br)."
+    ],
+    [
+     "12",
+     "4 O: 2p. Elektron ke-4 berpasangan di m = -1 dengan s = -1/2: (2, 1, -1, -1/2)."
+    ],
+    [
+     "13",
+     "Lonjakan besar setelah EI (1.450 ke 7.730) = 2 elektron valensi = golongan IIA. 2"
+    ],
+    [
+     "14",
+     "Dalam periode, jari-jari mengecil ke kanan; Cl paling kanan = paling kecil."
+    ]
+   ],
+   "size": 8.2,
+   "leading": 11.2,
+   "row_heights": [
+    17.2,
+    17.2,
+    17.2,
+    17.2,
+    17.2,
+    17.2,
+    17.2,
+    17.2,
+    17.2,
+    17.2,
+    17.2,
+    17.2,
+    17.2,
+    17.2,
+    17.2
+   ],
+   "gap": -2.21
+  },
+  {
+   "type": "p",
+   "text": "<b>PGK:</b> 15 = A, B, C (D dan E bukan peran kimia). 16 = A, B, E (C berbahaya, D dilarang). 17 = A, B, C (isoelektron: semua 10 elektron; isoton: neutron Na+ = 12 dan Mg2+ = 12; D salah karena nomor massa R",
+   "gap": 2.21
+  },
+  {
+   "type": "p",
+   "text": "= 20 dan T = 19 berbeda; E salah karena nomor massa P = 23 dan Q = 24 berbeda, jadi keduanya bukan isobar). 18 = A, C, D (B dan E terbalik). <b>BS:</b> 19 Salah (konsentrasi garam = variabel bebas). 20 Benar. 21 Salah (Na lebih besar dari Cl). 22 Benar. 23 Benar. 24 Salah (susu basi = perubahan kimia). 25 Salah (inti dijelaskan Rutherford, bukan Thomson). 26 Benar (2 + 6 = 8 = VIIIB). 27 Salah (hasil pengamatan: [Ar] 4s1 3d10, karena subkulit d penuh lebih",
+   "gap": -13.0
+  },
+  {
+   "type": "p",
+   "text": "stabil). <b>MJDK:</b> 28: 1-b, 2-c, 3-a, 4-d. 29: 1-c, 2-d, 3-b, 4-a. 30: 1-c, 2-a, 3-b, 4-d.",
+   "gap": 0.0
+  },
+  {
+   "type": "h3",
+   "text": "Model jawaban uraian",
+   "gap": 18.1
+  },
+  {
+   "type": "h3",
+   "text": "31. Rancangan penyelidikan",
+   "gap": 4.0
+  },
+  {
+   "type": "p",
+   "text": "<b>Rumusan masalah:</b> Bagaimana pengaruh luas permukaan (ukuran) tablet antasida terhadap laju reaksi dengan air? <b>Hipotesis:</b> Jika luas permukaan tablet makin besar (serbuk), maka laju reaksi makin cepat. <b>Variabel bebas:</b> ukuran tablet (utuh dan serbuk). <b>Variabel terikat:</b> waktu tablet larut/ laju reaksi. <b>Variabel kontrol:</b> jenis dan massa tablet, volume dan suhu air.",
+   "gap": -0.1
+  },
+  {
+   "type": "h3",
+   "text": "32. Bahan korosif",
+   "gap": 18.1
+  },
+  {
+   "type": "p",
+   "text": "<b>Bahaya:</b> merusak kulit (luka bakar kimia), mata, dan logam; uapnya mengiritasi. <b>APD:</b> jas lab, kacamata pelindung, sarung tangan, masker; bekerja di lemari asam. Saat mengencerkan, tambahkan asam ke air perlahan. <b>Tumpahan:</b> beri tahu guru/ laboran dan jauhkan orang lain, pakai APD, netralkan (mis. natrium bikarbonat), serap dengan penyerap/ pasir, kumpulkan di wadah limbah berlabel, bersihkan dan beri ventilasi. Kena kulit/ mata: bilas air mengalir sekitar 15 menit dan cari bantuan medis.",
+   "gap": -0.1
+  },
+  {
+   "type": "h3",
+   "text": "33. Rutherford dan Thomson",
+   "gap": 18.1
+  },
+  {
+   "type": "p",
+   "text": "<b>Percobaan:</b> sinar alfa ditembakkan ke lempeng emas yang sangat tipis. <b>Hasil:</b> sebagian besar lurus, sebagian kecil dibelokkan, sangat sedikit dipantulkan balik. <b>Struktur inti:</b> atom punya inti kecil, padat, bermuatan positif dan bermassa besar; sebagian besar atom ruang kosong; elektron mengelilingi inti. <b>Kelemahan Thomson:</b> muatan positif dianggap tersebar merata sehingga tidak menjelaskan adanya inti atom dan tidak sesuai hasil hamburan alfa.",
+   "gap": -0.1
+  },
+  {
+   "type": "page_break"
+  },
+  {
+   "type": "h3",
+   "text": "34. Cl dan Na",
+   "gap": 2.31
+  },
+  {
+   "type": "table",
+   "widths": [
+    0.3103,
+    0.3448,
+    0.3448
+   ],
+   "header": [
+    "",
+    "Cl (Z = 17)",
+    "Na (Z = 11)"
+   ],
+   "rows": [
+    [
+     "Konfigurasi",
+     "22625 1s 2s 2p 3s 3p",
+     "2261 1s 2s 2p 3s"
+    ],
+    [
+     "Bilangan kuantum elektron terakhir",
+     "(3, 1, 0, -1/2)",
+     "(3, 0, 0, +1/2)"
+    ],
+    [
+     "Periode",
+     "3",
+     "3"
+    ],
+    [
+     "Golongan",
+     "VIIA (7 elektron valensi)",
+     "IA (1 elektron valensi)"
+    ]
+   ],
+   "size": 8.2,
+   "leading": 11.2,
+   "row_heights": [
+    17.2,
+    17.2,
+    28.4,
+    17.2,
+    17.2
+   ],
+   "gap": -2.31
+  },
+  {
+   "type": "p",
+   "text": "<b>Keelektronegatifan:</b> Cl > Na. Dalam satu periode, keelektronegatifan naik ke kanan karena muatan inti efektif bertambah dan jari-jari mengecil. <b>35. Atom X dan ion X3+ (Fe) Partikel:</b> proton = 26; neutron = 56 - 26 = 30; elektron atom = 26; elektron X3+ = 26 - 3 = 23. <b>Konfigurasi atom:</b> 1s2 2s2 2p6 3s2 3p6 4s2 3d6 = [Ar] 4s2 3d6. <b>Ion X3+:</b> melepas elektron <b>4s dulu</b> (2 elektron), lalu 1 elektron 3d: [Ar] 3d5.",
+   "gap": 2.21
+  },
+  {
+   "type": "p",
+   "text": "<b>Letak:</b> periode 4; elektron 4s + 3d = 2 + 6 = 8, golongan <b>VIIIB</b>. <b>Elektron tidak berpasangan:</b> atom 3d6 = <b>4</b>; ion 3d5 = <b>5</b>.",
+   "gap": 32.0
+  },
+  {
+   "type": "page_break"
+  },
+  {
+   "type": "band",
+   "text": "CATATAN KESALAHAN + CHECKLIST PAGI",
+   "subtitle": "Tulis soal yang salah di sini. Inilah yang dibaca ulang besok pagi.",
+   "fill": "#111827",
+   "gap": -0.0
+  },
+  {
+   "type": "filltable",
+   "widths": [
+    0.1494,
+    0.115,
+    0.3678,
+    0.3678
+   ],
+   "header": [
+    "Bentuk soal",
+    "No.",
+    "Kenapa salah?",
+    "Cara yang benar"
+   ],
+   "rows": [
+    [
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     ""
+    ]
+   ],
+   "size": 8.6,
+   "leading": 11.6,
+   "row_heights": [
+    17.6,
+    22.0,
+    22.0,
+    22.0,
+    22.0,
+    22.0,
+    22.0,
+    22.0,
+    22.0,
+    22.0,
+    22.0,
+    22.0,
+    22.0
+   ],
+   "gap": 6.0
+  },
+  {
+   "type": "callout",
+   "variant": "success",
+   "title": "Checklist pagi hari H",
+   "items": [
+    "Sarapan, minum air, bawa alat tulis dan kalkulator jika diizinkan.",
+    "Hafal: p = Z, n = A - Z, e = Z - muatan; Aufbau (4s sebelum 3d); pengecualian Cr dan Cu; ion transisi melepas 4s dulu.",
+    "Hafal: periode = n terbesar; golongan A = elektron valensi; golongan B = ns + (n-1)d (8-10 = VIIIB); l: s 0, p 1, d 2; spin +1/2 dahulu.",
+    "Hafal: jari-jari mengecil ke kanan, membesar ke bawah; EI, keelektronegatifan naik ke kanan, turun ke bawah; lonjakan EI = valensi habis.",
+    "Hafal: Thomson (tanpa inti), Rutherford (inti, tidak jelaskan kestabilan), Bohr (kulit). Labu ukur = teliti. Korosif: sarung tangan dan kacamata, asam ke air.",
+    "PGK: periksa semua opsi. BS: baca kata penentu. Tenang dan jangan kosongkan uraian."
+   ],
+   "gap": 8.0
+  },
+  {
+   "type": "p",
+   "text": "<i>Semangat PSAS-nya!</i>",
+   "gap": 10.21
+  }
+ ]
+}
