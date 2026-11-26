@@ -39,7 +39,7 @@ BIOLOGI = {
          "variant": "note",
          "title": "Catatan:",
          "text": "Soal PG berbentuk artikel, ilustrasi, atau gambar. Soal esai "
-                 "menuntut analisis dan hitungan, jadi-latihan dengan konsep.",
+                 "menuntut analisis dan hitungan, jadi latih konsepnya.",
          "gap": 6.0},
 
         {"type": "h2", "text": "1. Ringkasan Materi", "gap": 9.55},
@@ -78,7 +78,7 @@ BIOLOGI = {
               "q": "Organel yang berperan sebagai tempat sintesis protein adalah ...",
               "opts": ["A. Ribosom", "B. Lisosom", "C. Mitokondria", "D. Golgi"]},
              {"n": "2.",
-              "q": "Enzim bekerjaoptimal pada pH ..."},
+              "q": "Enzim bekerja optimal pada pH ..."},
          ],
          "gap": 6.0},
 

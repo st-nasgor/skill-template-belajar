@@ -144,6 +144,13 @@ from `theme.GAP` is used.
 `table.widths` are relative weights, not points: `[0.1, 0.45, 0.2, 0.25]`
 means 10% / 45% / 20% / 25% of the content width.
 
+### Negative gaps
+
+A `gap` may be negative. The reference generator sometimes draws a box that
+overlaps the block above it, and the extractor records that faithfully. The
+ReportLab renderer honours it; the DOCX renderer clamps it to zero, because
+Word cannot overlap paragraphs.
+
 ### Geometry
 
 Everything is measured in PostScript points on A4 (595.2756 x 841.8898):
@@ -232,13 +239,21 @@ content are byte-identical.
 
 ## Known differences from the originals
 
-- The ReportLab path reproduces the originals almost exactly, but a small
-  number of paragraphs break one word earlier or later because the reference
-  generator's advance widths differ from the raw TTF widths by about 0.3%.
-  `src/studypack/text.py` compensates with a `WRAP_SCALE` factor.
+- The ReportLab path reproduces the originals almost exactly: same page count,
+  same block order, and identical glyph positions on the pages that have no
+  table-heavy content. A few paragraphs break one word earlier or later
+  because the reference generator's advance widths differ from the raw TTF
+  widths by about 0.3%. `src/studypack/text.py` compensates with a
+  `WRAP_SCALE` factor.
 - The DOCX path is **not** pixel-identical. It reproduces the visual
   language in native Word constructs so the file stays editable. Pagination
-  is close but not guaranteed to be identical.
+  is close but not guaranteed to be identical: the amber document comes out
+  at 11 pages against the original's 10, the chemistry document at 17 against
+  12, because Word breaks lines and table rows differently than ReportLab.
+- The reference PDFs draw a few boxes overlapping the block above them (the
+  chemistry document does this). The extractor records the overlap as a
+  negative `gap`; the DOCX renderer clamps it, the ReportLab renderer does
+  not.
 
 ---
 

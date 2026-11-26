@@ -406,43 +406,67 @@
    "gap": 2.21
   },
   {
-   "type": "table",
-   "gap": 4.17,
-   "size": 8.2,
-   "leading": 11.2,
-   "widths": [
-    0.3,
-    0.7
-   ],
-   "header": [
-    "Sektor",
-    "Peran dalam circular flow"
-   ],
-   "rows": [
-    [
-     "Rumah tangga",
-     "Menyediakan faktor produksi (tenaga kerja, tanah, modal) ke perusahaan lewat pasar faktor produksi; membayar barang dan jasa ke perusahaan lewat pasar barang dan jasa."
-    ],
-    [
-     "Perusahaan",
-     "Menggunakan faktor produksi untuk menghasilkan barang dan jasa; membayar balas jasa (upah, sewa, bunga, laba) kepada rumah tangga."
-    ],
-    [
-     "Pasar faktor produksi",
-     "Tempat rumah tangga dan perusahaan bertemu untuk melakukan barter faktor produksi dengan balas jasa."
-    ],
-    [
-     "Pasar barang dan jasa",
-     "Tempat rumah tangga dan perusahaan bertemu untuk melakukan barter barang dan jasa dengan uang."
-    ]
-   ]
+   "type": "p",
+   "text": "Aliran riil (barang, jasa, faktor produksi)Aliran uang (balas jasa, pengeluaran)",
+   "size": 7.0,
+   "leading": 11.5,
+   "gap": 5.47
+  },
+  {
+   "type": "p",
+   "text": "<b>PASAR FAKTOR PRODUKSI</b>",
+   "size": 8.0,
+   "leading": 11.5,
+   "gap": 7.74
+  },
+  {
+   "type": "p",
+   "text": "Faktor produksiFaktor produksi (tenaga kerja, tanah, modal, skill)",
+   "size": 6.8,
+   "leading": 11.5,
+   "gap": 28.41
+  },
+  {
+   "type": "p",
+   "text": "Upah, sewa,Balas jasa bunga, laba",
+   "size": 6.8,
+   "leading": 11.5,
+   "gap": 16.5
+  },
+  {
+   "type": "p",
+   "text": "<b>RUMAH TANGGAPERUSAHAAN</b>",
+   "size": 8.0,
+   "leading": 11.5,
+   "gap": 17.59
+  },
+  {
+   "type": "p",
+   "text": "Pengeluaran konsumsiPenerimaan",
+   "size": 6.8,
+   "leading": 11.5,
+   "gap": 23.41
+  },
+  {
+   "type": "p",
+   "text": "Barang dan jasapenjualanBarang dan jasa",
+   "size": 6.8,
+   "leading": 11.5,
+   "gap": 4.5
+  },
+  {
+   "type": "p",
+   "text": "<b>PASAR BARANG & JASA</b>",
+   "size": 8.0,
+   "leading": 11.5,
+   "gap": 35.59
   },
   {
    "type": "p",
    "text": "Tiga sektor menambah <b>pemerintah</b> (pajak, belanja pemerintah, subsidi). Empat sektor menambah <b>luar negeri</b> (ekspor, impor). Lima sektor menambah <b>lembaga keuangan</b> (tabungan dan investasi).",
    "size": 8.4,
    "leading": 11.5,
-   "gap": 12.02
+   "gap": 18.6
   },
   {
    "type": "h2",

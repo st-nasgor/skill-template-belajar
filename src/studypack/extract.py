@@ -383,21 +383,28 @@ def build_document(pdf_path, theme_name, footer=None):
             consumed.update(id(s) for s in inside)
 
         # ---- free text
-        free = [l for l in lines if id(l["spans"][0]) not in consumed]
+        # A line counts as consumed when *any* of its spans belongs to a
+        # region. Testing only the first span lets a line that starts outside
+        # a region but continues into it survive as free text, which then
+        # steals the region's lines and inflates the previous block's height.
+        free = [l for l in lines
+                if not any(id(s) in consumed for s in l["spans"])]
         blocks_free = group_free(free)
         for top, spec in blocks_free:
             items.append((top, spec))
 
         items.sort(key=lambda t: t[0])
-        prev_bottom, prev_y = theme.TOP_Y, theme.TOP_Y
+        prev_bottom = theme.TOP_Y
         first = True
         for y, spec in items:
             blocks.append(spec)
-            blk = B.make(spec, {"primary": theme.THEMES[theme_name]["primary"]})
-            h = blk.measure()
+            h = B.make(spec, {"primary": theme.THEMES[theme_name]["primary"]}).measure()
             spec["gap"] = round(y - prev_bottom, 2) if not first else round(y - theme.TOP_Y, 2)
+            # The gap can be negative: the reference generator sometimes draws
+            # a box that overlaps the block above it. That is faithful, so it
+            # is kept here; renderers that cannot overlap clamp it
+            # themselves.
             prev_bottom = y + h
-            prev_y = y
             first = False
     return {"meta": meta, "blocks": blocks}
 
@@ -456,6 +463,7 @@ def group_free(lines):
         if re.fullmatch(r"\d+\.", first_txt) and style_of(spans[0])[0]:
             y = ty(l)
             qitems = []
+            q_start = i
             while i < n:
                 cur = lines[i]
                 first = cur["spans"][0]

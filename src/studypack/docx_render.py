@@ -200,7 +200,9 @@ class DocxRenderer:
             if kind == "page_break":
                 self.doc.add_paragraph().add_run().add_break(WD_BREAK.PAGE)
                 continue
-            gap = float(spec.get("gap", theme.GAP.get(kind, 0.0)))
+            # A negative gap means the reference drew overlapping boxes. Word
+            # cannot overlap paragraphs, so the gap is clamped here.
+            gap = max(0.0, float(spec.get("gap", theme.GAP.get(kind, 0.0))))
             self._emit(kind, spec, gap)
             first = False
         return self.doc
@@ -239,7 +241,7 @@ class DocxRenderer:
 
     def _b_p(self, spec, gap):
         size = spec.get("size", BODY_SIZE)
-        leading = spec.get("leading", BODY_SIZE)
+        leading = spec.get("leading", BODY_LEADING)
         p = self.doc.add_paragraph()
         _set_spacing(p, leading, before=gap, after=0)
         _add_runs(p, spec["text"], size, spec.get("color", theme.INK))
@@ -253,7 +255,7 @@ class DocxRenderer:
 
     def _b_bullets(self, spec, gap):
         size = spec.get("size", BODY_SIZE)
-        leading = spec.get("leading", BODY_SIZE)
+        leading = spec.get("leading", BODY_LEADING)
         first = True
         for item in spec["items"]:
             p = self.doc.add_paragraph()
@@ -271,7 +273,9 @@ class DocxRenderer:
         """Render the callout as a 1x1 table so the box encloses every line."""
         bg, border = theme.CALLOUTS[spec.get("variant", "note")]
         size = spec.get("size", BODY_SIZE)
-        leading = spec.get("leading", BODY_SIZE)
+        leading = spec.get("leading", BODY_LEADING)
+
+        self._spacer(gap)
 
         table = self.doc.add_table(rows=1, cols=1)
         table.alignment = WD_TABLE_ALIGNMENT.LEFT
@@ -315,9 +319,6 @@ class DocxRenderer:
         if first is not None:
             first.text = ""
 
-        sp = self.doc.add_paragraph()
-        _set_spacing(sp, 1, before=gap, after=0)
-
     def _b_table(self, spec, gap):
         self._table(spec, gap, fillable=False)
 
@@ -331,6 +332,8 @@ class DocxRenderer:
         rows = spec.get("rows", [])
         ncols = len(spec["widths"])
         total_w = theme.CONTENT_W
+
+        self._spacer(gap)
 
         table = self.doc.add_table(rows=0, cols=ncols)
         table.alignment = WD_TABLE_ALIGNMENT.LEFT
@@ -367,13 +370,9 @@ class DocxRenderer:
         for ri, values in enumerate(rows):
             h = heights[ri + off] if ri + off < len(heights) else leading + 6
             fill_row(values, False, h)
-        # spacer paragraph carrying the gap
-        sp = self.doc.add_paragraph()
-        _set_spacing(sp, 1, before=gap, after=0)
-
     def _b_questions(self, spec, gap):
         size = spec.get("size", BODY_SIZE)
-        leading = spec.get("leading", BODY_SIZE)
+        leading = spec.get("leading", BODY_LEADING)
         q_gap = spec.get("q_gap", 6.0)
         opt_gap = spec.get("opt_gap", 2.0)
         first = True
@@ -387,6 +386,12 @@ class DocxRenderer:
                 _set_spacing(op, leading, before=opt_gap, after=0)
                 op.paragraph_format.left_indent = Pt(18)
                 _add_runs(op, opt, size, theme.INK)
+
+    def _spacer(self, gap):
+        if gap <= 0:
+            return
+        p = self.doc.add_paragraph()
+        _set_spacing(p, 1, before=gap, after=0)
 
 
 # ------------------------------------------------------------------ api

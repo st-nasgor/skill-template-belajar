@@ -156,7 +156,7 @@ A filled rectangle with a 0.8pt border in a matching, darker colour.
 | `danger` | `#FEF2F2` | `#FCA5A5` |
 | `success` | `#ECFDF5` | `#6EE7B7` |
 | `teal` | `#ECFEFF` | `#67E8F9` |
-| `mint` | `#F0DFAFA` -> `#F0FDFA` | `#5EEAD4` |
+| `mint` | `#F0FDFA` | `#5EEAD4` |
 
 Padding: 8pt left and right, 7.21pt above the first line, 2.79pt below the
 last.
