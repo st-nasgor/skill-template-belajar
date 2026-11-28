@@ -40,9 +40,11 @@ def _rgb(hexcolor):
 
 def _strip_markup(markup):
     """Return (plain_text, [(text, bold, italic)])."""
+    from .text import unescape
+
     out = []
     bold = ital = False
-    for piece in re.split(r"(</?[bi]>)", str(markup)):
+    for piece in re.split(r"(</?[bi]>)", unescape(markup)):
         if piece == "<b>":
             bold = True
             continue

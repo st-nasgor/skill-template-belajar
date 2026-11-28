@@ -1,0 +1,1314 @@
+{
+  "meta": {
+    "title": "PAKET KILAT GEOGRAFI - PSAS GANJIL",
+    "subtitle": "Kelas X | 35 soal: 14 PG, 4 PG kompleks, 9 benar-salah, 3 menjodohkan, 5 esai",
+    "footer": "Paket Kilat Geografi PSAS Ganjil - Kelas X",
+    "theme": "teal",
+    "page_word": "Hal."
+  },
+  "blocks": [
+    {
+      "type": "band",
+      "text": "PAKET KILAT GEOGRAFI - PSAS GANJIL",
+      "subtitle": "Kelas X | 35 soal, disusun dari kisi-kisi resmi PSAS Ganjil TA 2026/2027",
+      "gap": 0
+    },
+    {
+      "type": "p",
+      "text": "Format paket: <b>peta kisi-kisi</b>, lalu <b>ringkasan materi</b> per ruang lingkup, <b>soal latihan</b> per bentuk soal, dan <b>kunci + pembahasan</b> di belakang. Baca ringkasan, kerjakan soal tanpa melihat kunci, baru cocokkan.",
+      "gap": 8.2
+    },
+    {
+      "type": "h2",
+      "text": "Peta kisi-kisi PSAS",
+      "gap": 9.55
+    },
+    {
+      "type": "table",
+      "widths": [0.16, 0.14, 0.42, 0.28],
+      "header": ["Bentuk soal", "No. soal", "Materi yang diuji", "Cara menjawab"],
+      "rows": [
+        ["PG", "1-14", "Perkembangan geografi, tokoh, konsep esensial, objek studi, cabang, prinsip, penginderaan jauh, penelitian geografi", "Satu jawaban benar. Cari kata kunci fenomena"],
+        ["PGK", "15-18", "Prinsip geografi, pendekatan geografi, data dan variabel, instrumen kuesioner", "Pilih semua yang benar, bisa lebih dari satu"],
+        ["Benar-salah", "19-27", "Metode penelitian, hipotesis, jenis citra, unsur interpretasi, manfaat PJ dan SIG, syarat peta", "Tandai B atau S tiap pernyataan"],
+        ["Menjodohkan", "28-30", "Jenis peta menurut skala, komponen peta, metode penelitian", "Pasangkan kiri dan kanan"],
+        ["Esai", "31-35", "Konsep esensial, azimuth dan bearing, citra foto vs nonfoto, komponen SIG, langkah penelitian", "Uraikan sesuai perintah, sebut angka atau contoh"]
+      ],
+      "size": 8.0,
+      "leading": 11.0,
+      "gap": 4.0
+    },
+    {
+      "type": "table",
+      "widths": [0.29, 0.07, 0.28, 0.36],
+      "header": ["Ruang lingkup materi", "Soal", "Nomor soal", "Rgks."],
+      "rows": [
+        ["Konsep Dasar Geografi", "9", "1-5, 10, 11, 15, 16", "1"],
+        ["PJ (penginderaan jauh)", "4", "6, 21, 22, 23", "2"],
+        ["Metode Penelitian Geografi", "10", "7-9, 12-14, 17-20", "3"],
+        ["SIG", "3", "24-26", "4"],
+        ["Peta dan Pemetaan", "3", "27-29", "5"],
+        ["Esai lintas materi", "5", "31-35", "31-35"],
+        ["Jumlah", "35", "", ""]
+      ],
+      "size": 8.2,
+      "leading": 11.2,
+      "bold_cols": [0],
+      "gap": 8.0
+    },
+    {
+      "type": "note",
+      "text": "Kolom soal menghitung 30 soal objektif plus 5 esai. Esai 31-35 menguji materi yang sama secara uraian."
+    },
+    {
+      "type": "callout",
+      "variant": "note",
+      "title": "Strategi nilai maksimal",
+      "items": [
+        "<b>Sebaran level:</b> LOTS 20 soal, MOTS 7 soal, HOTS 8 soal. Setengah paket masih hafalan dan pemahaman, jadi pastikan istilah dan tokoh dikuasai dulu.",
+        "<b>Metode penelitian geografi adalah materi terbesar</b> (10 soal). Hafal tiga hal: jenis data, jenis penelitian, dan sistematika laporan.",
+        "<b>Soal azimuth selalu muncul di esai.</b> Latih konversi azimuth ke bearing sampai otomatis, 15 detik per angka.",
+        "<b>Peta dan PJ/SIG</b> paling sering berbentuk benar-salah. Baca tiap pernyataan satu per satu, jangan menilai seluruh paragraf."
+      ],
+      "gap": 8.0
+    },
+    {
+      "type": "callout",
+      "variant": "info",
+      "title": "Catatan:",
+      "text": "Soal latihan di paket ini disusun mengikuti kisi-kisi, bukan soal asli PSAS. Bentuk, level, dan IPTP sama, kalimat soal berbeda. Pakai untuk mengukur kesiapan, bukan menghafal jawaban.",
+      "gap": 6.0
+    },
+    {
+      "type": "table",
+      "widths": [0.3, 0.7],
+      "header": ["Level kognitif", "Nomor soal dan isi ujian"],
+      "rows": [
+        ["LOTS (C1-C2)", "1, 2, 5, 7, 8, 9, 11, 12, 13, 14, 15, 16, 18, 20, 22, 23, 24, 25, 26, 27. Hafalan istilah, tokoh, obyek geosfer, syarat data, komponen peta dan SIG"],
+        ["MOTS (C3)", "3, 4, 21, 31, 32. Terapkan konsep esensial dan jenis citra ke fenomena baru, hitung bearing"],
+        ["HOTS (C4-C5)", "6, 10, 17, 19, 33. Analisis interpretasi citra, contoh kajian regional, kebutuhan data, dan beda jenis citra"]
+      ],
+      "size": 8.2,
+      "leading": 11.2,
+      "bold_cols": [0],
+      "gap": 6.0
+    },
+
+    { "type": "page_break" },
+
+    {
+      "type": "band",
+      "text": "RINGKASAN 1: KONSEP DASAR GEOGRAFI",
+      "gap": 0
+    },
+    {
+      "type": "h2",
+      "text": "1. Perkembangan Ilmu Geografi dan Tokohnya",
+      "gap": 9.55
+    },
+    {
+      "type": "p",
+      "text": "Ilmu geografi berkembang lewat empat tahap besar. Kisi-kisi hanya menanyakan tahap dan tokoh, jadi cukup hafal ciri pembeda tiap tahap.",
+      "gap": 4.0
+    },
+    {
+      "type": "table",
+      "widths": [0.18, 0.13, 0.34, 0.35],
+      "header": ["Tahap", "Masa", "Ciri utama", "Tokoh"],
+      "rows": [
+        ["Geografi klasik", "sampai abad ke-18", "Kajian sebatas penjelasan bumi berdasarkan mitos, cerita rakyat, dan pengalaman pelaut; belum ada metode ilmiah", "Homer, Thales, Eratosthenes (pencipta istilah <i>geographica</i>), Strabo, Claudius Ptolemy"],
+        ["Geografi abad pertengahan", "abad 5-15", "Kajian berpusat pada tujuan keagamaan dan catatan perjalanan; berkembang di dunia Islam", "Al-Idrisi, Ibnu Batutah, Ibnu Khaldun"],
+        ["Geografi modern", "abad ke-18 sampai ke-20", "Bumi dikaji secara ilmiah dengan pengukuran, peta, dan penjelasan kausal; muncul konsep determinisme", "Immanuel Kant, Alexander von Humboldt, Karl Ritter, Ratzel, Vidal de la Blache"],
+        ["Geografi mutakhir", "abad ke-20 sampai kini", "Memakai komputer, satelit, SIG, dan penginderaan jauh; pendekatan kewilayahan dan ekologi manusia", "Roger Tomlinson (bapak SIG), Peter Haggett"]
+      ],
+      "size": 8.2,
+      "leading": 11.2,
+      "bold_cols": [0],
+      "gap": 4.0
+    },
+    {
+      "type": "note",
+      "text": "Kata kunci: \"mitos dan cerita rakyat\" menunjuk geografi klasik. \"Peta dan pengukuran ilmiah\" menunjuk geografi modern. \"Satelit dan SIG\" menunjuk geografi mutakhir."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Tokoh yang sering keliru",
+      "text": "<b>Eratosthenes</b> sudah ada di tahap klasik (mengukur keliling bumi), bukan modern. <b>Humboldt dan Ritter</b> adalah tonggak geografi modern. <b>Ratzel</b> membawa determinisme lingkungan, lawan dari posibilisme <b>Vidal de la Blache</b>.",
+      "gap": 6.0
+    },
+    {
+      "type": "h2",
+      "text": "2. Konsep Esensial Geografi",
+      "gap": 9.55
+    },
+    {
+      "type": "p",
+      "text": "Ada 10 konsep esensial yang dipakai untuk membaca fenomena geosfer. Soal PG dan esai biasanya menyodorkan fenomena, lalu menanyakan konsep yang paling sesuai.",
+      "gap": 4.0
+    },
+    {
+      "type": "table",
+      "widths": [0.19, 0.4, 0.41],
+      "header": ["Konsep", "Pengertian", "Contoh fenomena"],
+      "rows": [
+        ["Lokasi", "Posisi suatu objek. Absolut memakai koordinat, relatif memakai patokan sekitar", "Jakarta 6\u00b0 LS 106\u00b0 BT (absolut); pasar di seberang sekolah (relatif)"],
+        ["Jarak", "Ruang antara dua tempat. Absolut dalam km, relatif dalam waktu atau biaya", "Bandung-Jakarta 150 km (absolut); 2 jam naik kereta (relatif)"],
+        ["Keterjangkauan", "Mudah atau sulitnya suatu tempat dicapai", "Pulau terluar sulit dijangkau karena tidak ada penerbangan reguler"],
+        ["Pola", "Susunan atau bentuk persebaran objek", "Permukiman memanjang sungai, tanaman padi berjajar"],
+        ["Morfologi", "Bentuk muka bumi hasil proses alam", "Padi ditanam di dataran rendah, teh di lereng gunung, bakau di pantai"],
+        ["Aglomerasi", "Pengelompokan objek sejenis di satu wilayah", "Kawasan industri, pusat perdagangan, permukiman padat"],
+        ["Nilai guna", "Nilai suatu tempat berbeda bagi orang berbeda", "Lahan gambut berguna untuk sawit, tetapi tidak untuk permukiman"],
+        ["Interaksi", "Hubungan saling memengaruhi antartempat", "Desa memasok sayur, kota memasok barang industri"],
+        ["Diferensiasi area", "Setiap wilayah punya ciri berbeda", "Bali bertanah vulkanik subur, Nusa Tenggara lebih kering"],
+        ["Keterkaitan ruang", "Fenomena di satu tempat berpengaruh ke tempat lain", "Penggundulan hulu menyebabkan banjir hilir"]
+      ],
+      "size": 8.0,
+      "leading": 11.0,
+      "bold_cols": [0],
+      "gap": 4.0
+    },
+    {
+      "type": "callout",
+      "variant": "note",
+      "title": "Cara cepat memilih konsep",
+      "items": [
+        "Ada <b>koordinat atau patokan letak</b> → lokasi.",
+        "Ada <b>km, jam, atau biaya tempuh</b> → jarak (km absolut, jam/biaya relatif). Bandingkan juga <b>keterjangkauan</b>.",
+        "Ada <b>bentuk lahan atau relief</b> → morfologi.",
+        "Ada <b>susunan memanjang atau berjajar</b> → pola.",
+        "Ada <b>satu jenis usaha berkumpul</b> → aglomerasi.",
+        "Ada <b>dua wilayah saling memasok</b> → interaksi atau keterkaitan ruang."
+      ],
+      "gap": 6.0
+    },
+    {
+      "type": "h2",
+      "text": "3. Objek Studi, Cabang, dan Fenomena Geosfer",
+      "gap": 9.55
+    },
+    {
+      "type": "p",
+      "text": "Objek studi geografi dibagi dua. <b>Objek material</b> adalah sasaran kajiannya, yaitu geosfer. <b>Objek formal</b> adalah sudut pandangnya, yaitu pendekatan keruangan, ekologi, dan kompleks wilayah.",
+      "gap": 4.0
+    },
+    {
+      "type": "table",
+      "widths": [0.2, 0.36, 0.44],
+      "header": ["Lapisan", "Isi", "Contoh gejala"],
+      "rows": [
+        ["Atmosfer", "Udara dan cuaca-iklim", "El Nino, angin muson, hujan orografis, tornado"],
+        ["Litosfer", "Batuan dan relief", "Gempa, erupsi gunung api, gerak massa batuan"],
+        ["Hidrosfer", "Air di darat dan laut", "Banjir, sedimentasi sungai, gelombang tsunami, intrusi air laut"],
+        ["Biosfer", "Makhluk hidup dan tanah", "Kerusakan mangrove, persebaran hutan hujan tropis"],
+        ["Antroposfer", "Manusia dan aktivitasnya", "Urbanisasi, kepadatan penduduk, mobilitas harian"]
+      ],
+      "size": 8.2,
+      "leading": 11.2,
+      "bold_cols": [0],
+      "gap": 4.0
+    },
+    {
+      "type": "table",
+      "widths": [0.28, 0.72],
+      "header": ["Cabang geografi", "Contoh kajian"],
+      "rows": [
+        ["Geografi fisik", "Bentuk lahan, iklim, air, tanah, dan persebaran organisme"],
+        ["Geografi manusia", "Penduduk, ekonomi, politik, budaya, permukiman"],
+        ["Geografi regional", "Satu wilayah utuh yang dibatasi, dikaji dari fisik dan manusianya"],
+        ["Geografi teknik", "Peta, penginderaan jauh, dan SIG sebagai alat"],
+        ["Geografi sosial", "Interaksi sosial dan masalah sosial dalam ruang"],
+        ["Geografi ekonomi", "Lokasi dan persebaran kegiatan ekonomi"]
+      ],
+      "size": 8.2,
+      "leading": 11.2,
+      "bold_cols": [0],
+      "gap": 4.0
+    },
+    {
+      "type": "callout",
+      "variant": "info",
+      "title": "Geografi regional",
+      "text": "Kajiannya satu wilayah yang <b>dibatasi jelas</b>, misalnya \"potensi pertanian Kabupaten Sleman\", \"karakteristik Pulau Sumba\". Kalau contohnya menyebut satu wilayah lengkap dengan fisik dan penduduknya, itu geografi regional, bukan fisik atau manusia."
+    },
+    {
+      "type": "h2",
+      "text": "4. Prinsip dan Pendekatan Geografi",
+      "gap": 9.55
+    },
+    {
+      "type": "table",
+      "widths": [0.2, 0.4, 0.4],
+      "header": ["Prinsip", "Inti", "Kata kunci soal"],
+      "rows": [
+        ["Distribusi", "Persebaran fenomena di permukaan bumi", "tersebar, terkonsentrasi, merata, persebaran"],
+        ["Interelasi", "Hubungan saling terkait antargejala", "menyebabkan, memengaruhi, berhubungan"],
+        ["Deskripsi", "Penjelasan rinci suatu fenomena dengan fakta", "uraian, gambaran, kondisi"],
+        ["Korologi", "Kajian dalam satu wilayah tertentu", "di wilayah, di kawasan, tingkat lokal"]
+      ],
+      "size": 8.2,
+      "leading": 11.2,
+      "bold_cols": [0],
+      "gap": 4.0
+    },
+    {
+      "type": "table",
+      "widths": [0.2, 0.38, 0.42],
+      "header": ["Pendekatan", "Fokus", "Contoh"],
+      "rows": [
+        ["Keruangan", "Menelaah pola dan persebaran dalam ruang", "Peta persebaran kawasan kumuh di kota"],
+        ["Ekologi", "Hubungan manusia dengan lingkungan fisiknya", "Penduduk di lereng merapi menanam sayur karena lahannya subur"],
+        ["Kompleks wilayah", "Hubungan antarkawasan dalam satu wilayah", "Kebijakan wilayah metropolitan Jakarta-Bogor-Depok-Tangerang-Bekasi"]
+      ],
+      "size": 8.2,
+      "leading": 11.2,
+      "bold_cols": [0],
+      "gap": 4.0
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Jangan tertukar",
+      "text": "Prinsip menjawab <b>apa</b> yang dikaji (persebaran, hubungan, uraian, wilayah). Pendekatan menjawab <b>dari sudut mana</b> mengkajinya (ruang, lingkungan, wilayah gabungan). Soal PGK 15 dan 16 menguji dua hal ini bergantian."
+    },
+
+    { "type": "page_break" },
+
+    {
+      "type": "band",
+      "text": "RINGKASAN 2: PENGINDERAAN JAUH",
+      "gap": 0
+    },
+    {
+      "type": "h2",
+      "text": "1. Pengertian dan Jenis Citra",
+      "gap": 9.55
+    },
+    {
+      "type": "p",
+      "text": "Penginderaan jauh (PJ) adalah cara memperoleh informasi tentang objek di permukaan bumi <b>tanpa kontak langsung</b>. Alatnya sensor pada wahana, dipasang di pesawat (wahana udara) atau satelit (wahana angkasa).",
+      "gap": 4.0
+    },
+    {
+      "type": "table",
+      "widths": [0.22, 0.39, 0.39],
+      "header": ["Pembanding", "Citra foto", "Citra nonfoto"],
+      "rows": [
+        ["Sensor", "Kamera", "Penyapu, radiometer, atau radar"],
+        ["Spektrum", "Tampak (bisa ditambah UV dan inframerah dekat)", "Spektrum luas, termasuk inframerah termal dan gelombang mikro"],
+        ["Wahana", "Pesawat atau satelit", "Satelit atau balon"],
+        ["Sudut pandang", "Tegak atau miring", "Umumnya tegak"],
+        ["Kenampakan", "Menyerupai bentuk asli objek", "Tidak menyerupai bentuk asli, tampil sebagai pola atau nilai"]
+      ],
+      "size": 8.0,
+      "leading": 11.0,
+      "bold_cols": [0],
+      "gap": 4.0
+    },
+    {
+      "type": "table",
+      "widths": [0.26, 0.37, 0.37],
+      "header": ["Jenis citra (wahana)", "Ciri", "Contoh"],
+      "rows": [
+        ["Citra satelit", "Diambil dari antariksa, jangkauan luas, resolusi spasial lebih kasar", "Landsat, SPOT, Sentinel"],
+        ["Citra udara", "Diambil dari pesawat, jangkauan sempit, resolusi detail", "Foto udara desa, foto udang terbang untuk peta 1:5.000"]
+      ],
+      "size": 8.2,
+      "leading": 11.2,
+      "bold_cols": [0],
+      "gap": 4.0
+    },
+    {
+      "type": "h2",
+      "text": "2. Unsur Interpretasi Citra",
+      "gap": 9.55
+    },
+    {
+      "type": "table",
+      "widths": [0.22, 0.78],
+      "header": ["Unsur", "Yang diamati"],
+      "rows": [
+        ["Rona dan warna", "Terang gelap (rona) atau hijau kekuningan (warna) suatu objek"],
+        ["Bentuk", "Siluet atau kontur objek, misalnya segi empat persegi dan beraturan untuk sawah"],
+        ["Ukuran", "Dimensi objek, bisa dipakai mengukur lebar jalan"],
+        ["Pola", "Susunan berulang, misalnya barisan pohon karet"],
+        ["Bayangan", "Arah dan panjang bayangan; membantu mengenali menara dan bangunan tinggi"],
+        ["Tekstur", "Kasar halusnya rona akibat butir objek, misalnya hutan kasar dan air halus"],
+        ["Situs", "Posisi objek terhadap objek lain di sekitarnya"],
+        ["Asosiasi", "Objek yang menjadi penanda pasangan, misalnya lapangan bola dekat sekolah"],
+        ["Konvergensi bukti", "Gabungan beberapa unsur untuk menyimpulkan satu objek"]
+      ],
+      "size": 8.2,
+      "leading": 11.2,
+      "bold_cols": [0],
+      "gap": 4.0
+    },
+    {
+      "type": "h2",
+      "text": "3. Manfaat Penginderaan Jauh",
+      "gap": 9.55
+    },
+    {
+      "type": "table",
+      "widths": [0.28, 0.72],
+      "header": ["Bidang", "Manfaat"],
+      "rows": [
+        ["Meteorologi", "Pemantauan awan, pola angin, dan inti hujan untuk prakiraan cuaca jangka pendek"],
+        ["Klimatologi", "Pemantauan suhu permukaan laut, tutupan awan, dan kekeringan jangka panjang"],
+        ["Sumber daya air", "Pemantauan debit sungai, luas genangan, dan sebaran salju"],
+        ["Pertanian", "Inventarisasi luas panen, jenis tanaman, dan serangan hama"],
+        ["Mitigasi bencana", "Pemantauan aktivitas gunung api, banjir, dan tanah longsor"],
+        ["Kehutanan", "Pemetaan tutupan hutan dan deteksi titik panas"]
+      ],
+      "size": 8.2,
+      "leading": 11.2,
+      "bold_cols": [0],
+      "gap": 4.0
+    },
+    {
+      "type": "callout",
+      "variant": "note",
+      "title": "Saat membaca citra",
+      "items": [
+        "Awan = <b>putih terang dengan tekstur lembut</b>, bergerak antarwaktu.",
+        "Gunung api aktif = <b>pola gawir dan tutupan lahan gelap</b> di sekitar kawah, dengan uap yang terlihat di citra suhu.",
+        "Kota = <b>tekstur berbutir halus sampai kasar</b>, dengan grid jalan dan bangunan segi empat.",
+        "Sawah = <b>petak segi empat beraturan</b>, rona seragam bila satu varietas.",
+        "Interpretasi yang benar menjawab <b>apa objeknya</b> dan <b>untuk apa informasi itu dipakai</b>, bukan hanya warna citranya."
+      ],
+      "gap": 6.0
+    },
+
+    { "type": "page_break" },
+
+    {
+      "type": "band",
+      "text": "RINGKASAN 3: METODE PENELITIAN GEOGRAFI",
+      "gap": 0
+    },
+    {
+      "type": "h2",
+      "text": "1. Jenis dan Sumber Data",
+      "gap": 9.55
+    },
+    {
+      "type": "table",
+      "widths": [0.22, 0.39, 0.39],
+      "header": ["Pembanding", "Data primer", "Data sekunder"],
+      "rows": [
+        ["Sumber", "Peneliti mengambil sendiri di lapangan", "Diambil dari pihak lain atau dokumen lama"],
+        ["Cara", "Wawancara, observasi, kuesioner, pengukuran, dokumentasi langsung", "Dokumen BMKG, BPS, peta hasil sebelumnya, laporan dinas"],
+        ["Sifat", "Asli, langsung dari objek", "Hasil pengolahan orang lain"],
+        ["Contoh", "Hasil wawancara petani, hasil ukur debit sungai hari ini", "Data curah hujan 10 tahun dari BMKG, data penduduk dari BPS"]
+      ],
+      "size": 8.0,
+      "leading": 11.0,
+      "bold_cols": [0],
+      "gap": 4.0
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Syarat data yang baik",
+      "text": "<b>Objektif</b> = data sesuai kenyataan, tidak dipengaruhi pendapat peneliti. <b>Representatif</b> = mewakili populasi. <b>Relevan</b> = sesuai masalah. <b>Up to date</b> = terbaru. <b>Valid dan reliabel</b> = mengukur yang seharusnya dan hasilnya tetap bila diulang."
+    },
+    {
+      "type": "h2",
+      "text": "2. Jenis dan Metode Penelitian",
+      "gap": 9.55
+    },
+    {
+      "type": "table",
+      "widths": [0.24, 0.34, 0.42],
+      "header": ["Jenis penelitian", "Ciri", "Contoh"],
+      "rows": [
+        ["Kuantitatif", "Data berupa angka, diolah statistik, menguji hipotesis", "Hubungan ketinggian tempat dengan suhu udara"],
+        ["Kualitatif", "Data berupa kata atau deskripsi, diolah naratif", "Bagaimana petani memaknai pergeseran musim"],
+        ["Deskriptif", "Menjelaskan keadaan apa adanya, tanpa perlakuan", "Gambaran kondisi sanitasi kampung"],
+        ["Eksperimen", "Ada perlakuan dan kelompok pembanding", "Efek mulsa terhadap suhu tanah"],
+        ["Survei", "Mengambil sampel dari populasi luas", "Kuesioner kepuasan layanan air bersih"]
+      ],
+      "size": 8.0,
+      "leading": 11.0,
+      "bold_cols": [0],
+      "gap": 4.0
+    },
+    {
+      "type": "table",
+      "widths": [0.24, 0.76],
+      "header": ["Metode penelitian geografi", "Inti"],
+      "rows": [
+        ["Historis", "Rekonstruksi kejadian masa lalu dari dokumen, peta lama, atau citra lama"],
+        ["Deskriptif", "Menjelaskan kondisi sekarang secara rinci"],
+        ["Eksperimen", "Menguji pengaruh variabel dalam kondisi terkendali"],
+        ["Survei", "Menjangkau wilayah luas dengan sampel"],
+        ["Studi kasus", "Mendalami satu kasus khusus"],
+        ["Komparatif", "Membandingkan dua wilayah atau dua waktu"]
+      ],
+      "size": 8.2,
+      "leading": 11.2,
+      "bold_cols": [0],
+      "gap": 4.0
+    },
+    {
+      "type": "h2",
+      "text": "3. Rancangan Penelitian: Variabel, Instrumen, Hipotesis",
+      "gap": 9.55
+    },
+    {
+      "type": "bullets",
+      "items": [
+        "<b>Variabel bebas</b> = yang diubah peneliti. <b>Variabel terikat</b> = yang diukur akibatnya. <b>Variabel kontrol</b> = yang dijaga tetap.",
+        "<b>Hipotesis</b> = dugaan sementara yang bisa diuji. Syaratnya: dinyatakan dengan jelas, berdasarkan teori atau fakta, dapat diuji, dan tidak berbentuk pertanyaan.",
+        "<b>Kuesioner atau angket</b> = daftar pertanyaan tertulis untuk memperoleh data primer. Pedomannya: satu pertanyaan satu maksud, kalimat singkat dan jelas, tidak menuntun jawaban, tidak menyentuh privasi, pilihan jawaban lengkap dan tidak tumpang tindih."
+      ],
+      "gap": 4.0
+    },
+    {
+      "type": "table",
+      "widths": [0.26, 0.74],
+      "header": ["Variabel", "Contoh (pengaruh ketinggian terhadap suhu udara)"],
+      "rows": [
+        ["Bebas", "Ketinggian tempat (meter)"],
+        ["Terikat", "Suhu udara (derajat Celsius)"],
+        ["Kontrol", "Waktu pengukuran, jenis termometer, kondisi cuaca"]
+      ],
+      "size": 8.2,
+      "leading": 11.2,
+      "bold_cols": [0],
+      "gap": 4.0
+    },
+    {
+      "type": "h2",
+      "text": "4. Langkah Penelitian dan Sistematika Laporan",
+      "gap": 9.55
+    },
+    {
+      "type": "p",
+      "text": "<b>Langkah penelitian:</b> menentukan masalah → studi pendahuluan dan kajian pustaka → merumuskan hipotesis → menentukan variabel dan sampel → menyusun instrumen → mengumpulkan data → mengolah dan menganalisis data → menarik kesimpulan → menyusun laporan.",
+      "gap": 4.0
+    },
+    {
+      "type": "table",
+      "widths": [0.3, 0.7],
+      "header": ["Bagian laporan", "Isi singkat"],
+      "rows": [
+        ["Halaman judul", "Judul, penyusun, sekolah, tahun"],
+        ["Abstrak", "Ringkasan tujuan, metode, hasil, dan kesimpulan"],
+        ["Pendahuluan", "Latar belakang, rumusan masalah, tujuan, manfaat"],
+        ["Tinjauan pustaka", "Teori dan penelitian terdahulu"],
+        ["Metode", "Jenis penelitian, populasi, sampel, instrumen, teknik analisis"],
+        ["Hasil dan pembahasan", "Data, tabel, grafik, dan tafsirannya"],
+        ["Kesimpulan dan saran", "Jawaban atas rumusan masalah, lalu saran"],
+        ["Daftar pustaka dan lampiran", "Sumber rujukan dan dokumen pendukung"]
+      ],
+      "size": 8.2,
+      "leading": 11.2,
+      "bold_cols": [0],
+      "gap": 4.0
+    },
+    {
+      "type": "callout",
+      "variant": "note",
+      "title": "Kaidah kebahasaan laporan",
+      "items": [
+        "Baku dan formal, tanpa bahasa sehari-hari.",
+        "Objektif, tanpa opini pribadi di bagian hasil.",
+        "Logis dan sistematis, satu gagasan per paragraf.",
+        "Menyebut <b>sumber pustaka</b> untuk setiap klaim, bukan mengeja pendapat sendiri sebagai fakta.",
+        "Penulisan data memakai satuan dan angka yang seragam."
+      ],
+      "gap": 6.0
+    },
+
+    { "type": "page_break" },
+
+    {
+      "type": "band",
+      "text": "RINGKASAN 4: SISTEM INFORMASI GEOGRAFIS",
+      "gap": 0
+    },
+    {
+      "type": "h2",
+      "text": "1. Pengertian dan Komponen SIG",
+      "gap": 9.55
+    },
+    {
+      "type": "p",
+      "text": "SIG adalah sistem berbasis komputer untuk <b>memasukkan, menyimpan, mengolah, menganalisis, dan menampilkan</b> data bereferensi geografis. Hasilnya berupa peta dan informasi spasial yang dipakai untuk pengambilan keputusan.",
+      "gap": 4.0
+    },
+    {
+      "type": "table",
+      "widths": [0.2, 0.5, 0.3],
+      "header": ["Komponen", "Isi", "Contoh"],
+      "rows": [
+        ["Perangkat keras", "Alat fisik pengolah data", "Komputer, digitizer, scanner, printer"],
+        ["Perangkat lunak", "Program pengolah data spasial", "ArcGIS, QGIS, GRASS, MapInfo"],
+        ["Data", "Bahan utama SIG", "Peta, koordinat, atribut, data satelit"],
+        ["Manusia", "Pelaksana dan penentu kebijakan", "Operator, analis, pengambil keputusan"],
+        ["Metode", "Prosedur kerja dari input sampai output", "SOP digitasi dan analisis overlay"],
+        ["Jaringan", "Sarana berbagi data antarpengguna", "Server, cloud, internet"]
+      ],
+      "size": 8.0,
+      "leading": 11.0,
+      "bold_cols": [0],
+      "gap": 4.0
+    },
+    {
+      "type": "table",
+      "widths": [0.28, 0.72],
+      "header": ["Tahapan kerja SIG", "Kegiatan"],
+      "rows": [
+        ["Masukan", "Digitasi, scanning, impor data, input data atribut"],
+        ["Pengolahan", "Penyuntingan, perbaikan topologi, transformasi koordinat"],
+        ["Analisis", "Overlay, buffer, klasifikasi, perhitungan jarak"],
+        ["Keluaran", "Peta, tabel, grafik, laporan"]
+      ],
+      "size": 8.2,
+      "leading": 11.2,
+      "bold_cols": [0],
+      "gap": 4.0
+    },
+    {
+      "type": "h2",
+      "text": "2. Manfaat SIG",
+      "gap": 9.55
+    },
+    {
+      "type": "table",
+      "widths": [0.3, 0.7],
+      "header": ["Bidang", "Manfaat"],
+      "rows": [
+        ["Inventarisasi SDA", "Pemetaan luas lahan pertanian, potensi tambang, hutan, dan sumber air"],
+        ["Keselamatan masyarakat", "Peta rawan bencana, jalur evakuasi, dan pemantauan titik rawan"],
+        ["Tata ruang", "Penentuan lokasi permukiman, industri, dan kawasan lindung"],
+        ["Kesehatan", "Pemetaan sebaran penyakit dan persebaran fasilitas kesehatan"],
+        ["Transportasi", "Perencanaan rute, analisis jaringan jalan, penentuan lokasi terminal"],
+        ["Bisnis", "Pemilihan lokasi cabang berdasarkan kepadatan dan daya beli"]
+      ],
+      "size": 8.2,
+      "leading": 11.2,
+      "bold_cols": [0],
+      "gap": 4.0
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "PJ dan SIG beda peran",
+      "text": "<b>Penginderaan jauh</b> mengambil data gambar dari jauh. <b>SIG</b> mengolah data itu bersama data lain sampai menjadi peta keputusan. Satelit mengambil citra, SIG memetakan area banjir dan menentukan jalur evakuasi."
+    },
+
+    { "type": "page_break" },
+
+    {
+      "type": "band",
+      "text": "RINGKASAN 5: PETA DAN PEMETAAN",
+      "gap": 0
+    },
+    {
+      "type": "h2",
+      "text": "1. Syarat Peta yang Baik dan Komponennya",
+      "gap": 9.55
+    },
+    {
+      "type": "callout",
+      "variant": "note",
+      "title": "Syarat peta yang baik",
+      "text": "<b>Sama</b> (conform): bentuk wilayah tetap seperti aslinya. <b>Ekuivalen</b>: luas wilayah di peta sesuai luas sebenarnya. <b>Ekuidistan</b>: jarak di peta berlaku pada jarak sebenarnya. Skala kecil tidak bisa memenuhi ketiganya sekaligus."
+    },
+    {
+      "type": "table",
+      "widths": [0.28, 0.72],
+      "header": ["Komponen peta", "Fungsi"],
+      "rows": [
+        ["Judul", "Menjelaskan isi peta"],
+        ["Skala", "Perbandingan jarak peta dengan jarak sebenarnya"],
+        ["Legenda", "Keterangan simbol pada peta"],
+        ["Arah mata angin", "Menunjukkan orientasi peta"],
+        ["Garis lintang dan bujur", "Menentukan letak absolut"],
+        ["Inset", "Peta kecil untuk menunjukkan posisi peta utama"],
+        ["Garis tepi", "Batas peta dan koordinat tepi"],
+        ["Sumber dan tahun", "Asal data dan waktu pembuatan"]
+      ],
+      "size": 8.2,
+      "leading": 11.2,
+      "bold_cols": [0],
+      "gap": 4.0
+    },
+    {
+      "type": "table",
+      "widths": [0.26, 0.3, 0.44],
+      "header": ["Jenis peta menurut skala", "Rentang skala", "Contoh"],
+      "rows": [
+        ["Peta kadaster", "1:100 - 1:5.000", "Peta sertifikat tanah, peta desa"],
+        ["Peta skala besar", "1:5.000 - 1:250.000", "Peta kota dan kabupaten"],
+        ["Peta skala sedang", "1:250.000 - 1:500.000", "Peta provinsi"],
+        ["Peta skala kecil", "1:500.000 - 1:1.000.000", "Peta pulau atau negara kecil"],
+        ["Peta geografis", "lebih dari 1:1.000.000", "Peta dunia, atlas"]
+      ],
+      "size": 8.2,
+      "leading": 11.2,
+      "bold_cols": [0],
+      "gap": 4.0
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Hati-hati arah skala",
+      "text": "Penyebut makin kecil (1:5.000), skalanya makin besar, wilayahnya makin sempit, detailnya makin banyak. Penyebut makin besar (1:2.000.000), skalanya makin kecil, wilayah makin luas, detail makin sedikit."
+    },
+    {
+      "type": "h2",
+      "text": "2. Arah: Azimuth dan Bearing",
+      "gap": 9.55
+    },
+    {
+      "type": "p",
+      "text": "Soal arah muncul di esai nomor 32. Kuasai konversi azimuth ke bearing, karena satu kesalahan kuadran membatalkan seluruh jawaban.",
+      "gap": 4.0
+    },    {
+      "type": "bullets",
+      "items": [
+        "<b>Azimuth</b> = sudut dari utara, dihitung searah jarum jam, nilai 0\u00b0 sampai 360\u00b0. Satu angka saja.",
+        "<b>Bearing</b> = sudut dari utara atau selatan, ke arah timur atau barat, nilai 0\u00b0 sampai 90\u00b0. Ditulis dengan arah, misalnya U 30\u00b0 T.",
+        "<b>Sistem kuadran</b> membagi lingkaran jadi empat: U-T (0-90), S-T (90-180), S-B (180-270), U-B (270-360)."
+      ],
+      "gap": 4.0
+    },
+    {
+      "type": "table",
+      "widths": [0.24, 0.3, 0.46],
+      "header": ["Azimuth", "Kuadran", "Rumus bearing"],
+      "rows": [
+        ["0\u00b0 - 90\u00b0", "U-T", "Bearing = azimuth"],
+        ["90\u00b0 - 180\u00b0", "S-T", "Bearing = 180\u00b0 - azimuth"],
+        ["180\u00b0 - 270\u00b0", "S-B", "Bearing = azimuth - 180\u00b0"],
+        ["270\u00b0 - 360\u00b0", "U-B", "Bearing = 360\u00b0 - azimuth"]
+      ],
+      "size": 8.2,
+      "leading": 11.2,
+      "bold_cols": [0],
+      "gap": 4.0
+    },
+    {
+      "type": "callout",
+      "variant": "info",
+      "title": "Uji cepat",
+      "text": "Azimuth 45\u00b0 → U 45\u00b0 T. Azimuth 135\u00b0 → 180 - 135 = S 45\u00b0 T. Azimuth 225\u00b0 → 225 - 180 = S 45\u00b0 B. Azimuth 300\u00b0 → 360 - 300 = U 60\u00b0 B. Wajib mencantumkan huruf arah, angka saja salah."
+    },
+
+    { "type": "page_break" },
+
+    {
+      "type": "band",
+      "text": "SOAL LATIHAN",
+      "subtitle": "35 soal mengikuti kisi-kisi. Kerjakan tanpa melihat kunci, lalu periksa di bagian belakang.",
+      "gap": 0
+    },
+    {
+      "type": "h2",
+      "text": "A. Pilihan Ganda (1-14)",
+      "gap": 9.55
+    },
+    {
+      "type": "p",
+      "text": "Pilih satu jawaban yang paling tepat.",
+      "gap": 4.0
+    },
+    {
+      "type": "questions",
+      "items": [
+        {
+          "n": "1.",
+          "q": "Masyarakat masa itu menjelaskan bentuk bumi lewat mitos dan cerita rakyat pelaut. Belum ada pengukuran dan metode ilmiah. Tahap perkembangan geografi yang dimaksud adalah ...",
+          "opts": ["A. geografi mutakhir", "B. geografi modern", "C. geografi klasik", "D. geografi abad pertengahan", "E. geografi teknik"]
+        },
+        {
+          "n": "2.",
+          "q": "Ciri masa geografi modern adalah kajian bumi secara ilmiah dengan pengukuran, peta, dan penjelasan kausal. Tokoh yang menjadi tonggak masa ini adalah ...",
+          "opts": ["A. Homer dan Thales", "B. Al-Idrisi dan Ibnu Batutah", "C. Alexander von Humboldt dan Karl Ritter", "D. Roger Tomlinson dan Peter Haggett", "E. Eratosthenes dan Strabo"]
+        },
+        {
+          "n": "3.",
+          "q": "Padi ditanam di dataran rendah yang berair, sementara teh dan hortikultura dikembangkan di lereng gunung. Konsep geografi yang paling sesuai untuk mengkaji persebaran itu adalah ...",
+          "opts": ["A. aglomerasi", "B. morfologi", "C. pola", "D. nilai guna", "E. lokasi"]
+        },
+        {
+          "n": "4.",
+          "q": "Antarkota A dan B berjarak 180 km. Naik kereta butuh 2 jam dengan tarif 120 ribu, naik bus butuh 5 jam dengan tarif 60 ribu. Konsep yang tepat untuk menjelaskan kondisi ini adalah ...",
+          "opts": ["A. jarak absolut dan jarak relatif", "B. lokasi absolut dan lokasi relatif", "C. pola dan diferensiasi area", "D. keterjangkauan dan keterkaitan ruang", "E. aglomerasi dan nilai guna"]
+        },
+        {
+          "n": "5.",
+          "q": "Pada sebuah kota, awan gelap menjulang membentuk menara, lalu hujan turun deras disertai petir dalam waktu singkat. Fenomena yang dimaksud adalah ...",
+          "opts": ["A. angin muson", "B. hujan orografis", "C. hujan konvektif", "D. kabut radiasi", "E. angin fohn"]
+        },
+        {
+          "n": "6.",
+          "q": "Citra satelit merekam uap putih di atas kawah dan titik panas di puncak yang bergerak tiap hari. Analisis yang tepat dari hasil interpretasi citra tersebut adalah ...",
+          "opts": ["A. uap itu asap industri, jadi aman dipantau dengan citra udara seminggu sekali", "B. peningkatan uap dan titik panas menandakan aktivitas vulkanik, perlu dipantau rutin sebagai dasar peringatan dini", "C. citra tidak bisa dipakai untuk gunung api karena tropis selalu berawan", "D. titik panas menunjukkan permukiman padat di lereng", "E. perubahan citra hanya akibat musim hujan"]
+        },
+        {
+          "n": "7.",
+          "q": "Peneliti mengumpulkan sumber data: (1) hasil wawancara petani, (2) data curah hujan 10 tahun dari BMKG, (3) pengukuran debit sungai hari ini, (4) data penduduk dari BPS, (5) foto udara 2015. Data yang termasuk data sekunder adalah ...",
+          "opts": ["A. 1, 3, 5", "B. 1, 2, 4", "C. 2, 4, 5", "D. 2, 3, 4", "E. 3, 4, 5"]
+        },
+        {
+          "n": "8.",
+          "q": "Sebuah laporan memuat populasi, sampel, teknik pengambilan sampel, dan teknik analisis data. Bagian laporan tersebut adalah ...",
+          "opts": ["A. pendahuluan", "B. tinjauan pustaka", "C. metode penelitian", "D. hasil penelitian", "E. kesimpulan dan saran"]
+        },
+        {
+          "n": "9.",
+          "q": "Karakteristik bahasa yang harus dipenuhi laporan penelitian geografi adalah ...",
+          "opts": ["A. baku, objektif, dan memakai istilah keilmuan", "B. populer, persuasif, dan memakai sapaan pembaca", "C. naratif, penuh kiasan, dan berkesan puitis", "D. bercampur bahasa daerah agar mudah dipahami", "E. bebas, asal sumbernya jelas"]
+        },
+        {
+          "n": "10.",
+          "q": "Cabang ilmu geografi terbagi menjadi fisik, manusia, regional, teknik, sosial, dan ekonomi. Contoh kajian geografi regional adalah ...",
+          "opts": ["A. proses pembentukan awan cumulonimbus", "B. persebaran kasus stunting di Pulau Sumba tahun 2026", "C. analisis tutupan lahan dengan citra satelit", "D. pengaruh inflasi terhadap belanja rumah tangga", "E. model atom dalam kimia fisik"]
+        },
+        {
+          "n": "11.",
+          "q": "Gejala berikut tergolong fenomena hidrosfer, kecuali ...",
+          "opts": ["A. banjir bandang di Kali Mas", "B. naiknya muka air laut di pesisir Demak", "C. intrusi air laut di kota pesisir", "D. erupsi freatik gunung api", "E. pendangkalan muara sungai"]
+        },
+        {
+          "n": "12.",
+          "q": "Penelitian bertujuan mengukur pengaruh ketinggian terhadap suhu udara dengan angka dan uji statistik. Jenis penelitian yang dimaksud adalah ...",
+          "opts": ["A. kualitatif", "B. kuantitatif", "C. historis", "D. studi kasus", "E. deskriptif"]
+        },
+        {
+          "n": "13.",
+          "q": "Data dianggap objektif apabila ...",
+          "opts": ["A. diambil dari banyak responden", "B. terbaru dan berskala nasional", "C. sesuai kenyataan dan tidak dipengaruhi pendapat peneliti", "D. mewakili populasi", "E. diambil dengan kuesioner tertutup"]
+        },
+        {
+          "n": "14.",
+          "q": "Pengertian data primer dalam penelitian geografi adalah ...",
+          "opts": ["A. data yang diambil dari dokumen dinas terkait", "B. data yang dikumpulkan langsung oleh peneliti dari objek penelitian", "C. data hasil pengolahan statistik pihak lain", "D. data yang bersumber dari peta lama", "E. data yang diambil dari laporan penelitian sebelumnya"]
+        }
+      ],
+      "gap": 2.0
+    },
+
+    {
+      "type": "h2",
+      "text": "B. Pilihan Ganda Kompleks (15-18)",
+      "gap": 12.0
+    },
+    {
+      "type": "note",
+      "text": "Pilih semua jawaban yang benar. Bisa lebih dari satu."
+    },
+    {
+      "type": "questions",
+      "items": [
+        {
+          "n": "15.",
+          "q": "Pilih semua pernyataan yang termasuk <b>prinsip</b> geografi:",
+          "opts": [
+            "A. Distribusi: persebaran fenomena di permukaan bumi",
+            "B. Interelasi: hubungan saling memengaruhi antargejala",
+            "C. Korologi: kajian dalam satu wilayah tertentu",
+            "D. Ekologi: hubungan manusia dengan lingkungan fisiknya",
+            "E. Deskripsi: penjelasan rinci suatu gejala dengan fakta"
+          ]
+        },
+        {
+          "n": "16.",
+          "q": "Pilih semua pernyataan yang termasuk <b>pendekatan</b> geografi:",
+          "opts": [
+            "A. Keruangan",
+            "B. Ekologi",
+            "C. Kompleks wilayah",
+            "D. Distribusi",
+            "E. Deskripsi"
+          ]
+        },
+        {
+          "n": "17.",
+          "q": "Peneliti ingin mengkaji sebaran kasus demam berdarah dan hubungannya dengan kepadatan penduduk serta keberadaan genangan air. Data yang diperlukan adalah ...",
+          "opts": [
+            "A. Jumlah kasus per kelurahan dari puskesmas",
+            "B. Kepadatan penduduk per kelurahan",
+            "C. Peta sebaran dan jumlah genangan atau tempat penampungan air",
+            "D. Data curah hujan 10 tahun, sudah cukup tanpa data lain",
+            "E. Waktu belajar siswa di sekolah"
+          ]
+        },
+        {
+          "n": "18.",
+          "q": "Pilih semua pedoman menyusun pertanyaan kuesioner yang benar:",
+          "opts": [
+            "A. Satu pertanyaan mengandung satu maksud",
+            "B. Kalimat singkat, jelas, dan mudah dipahami",
+            "C. Pertanyaan tidak menuntun ke satu jawaban",
+            "D. Semua pertanyaan ditulis terbuka tanpa pilihan",
+            "E. Pilihan jawaban saling menutupi dan tumpang tindih"
+          ]
+        }
+      ],
+      "gap": 2.0
+    },
+
+    {
+      "type": "h2",
+      "text": "C. Benar-Salah (19-27)",
+      "gap": 12.0
+    },
+    {
+      "type": "note",
+      "text": "Tulis B untuk benar dan S untuk salah pada tiap pernyataan."
+    },
+    {
+      "type": "questions",
+      "items": [
+        {
+          "n": "19.",
+          "q": "Dua citra foto wilayah yang sama sebelum dan sesudah bencana dipakai membandingkan perubahan tutupan lahan. Metode yang sesuai adalah komparatif, bukan historis.",
+          "opts": ["(B / S)"]
+        },
+        {
+          "n": "20.",
+          "q": "Hipotesis yang baik dirumuskan sebagai pertanyaan agar bisa dijawab.",
+          "opts": ["(B / S)"]
+        },
+        {
+          "n": "21.",
+          "q": "Kenampakan kota yang diambil dari satelit dengan sensor penyapu beberapa kanal sekaligus termasuk citra satelit nonfoto.",
+          "opts": ["(B / S)"]
+        },
+        {
+          "n": "22.",
+          "q": "Bentuk, ukuran, dan bayangan termasuk unsur interpretasi citra.",
+          "opts": ["(B / S)"]
+        },
+        {
+          "n": "23.",
+          "q": "Pemantauan tutupan awan dan inti hujan untuk prakiraan cuaca termasuk manfaat penginderaan jauh di bidang meteorologi.",
+          "opts": ["(B / S)"]
+        },
+        {
+          "n": "24.",
+          "q": "Digitizer, scanner, dan printer termasuk komponen perangkat lunak SIG.",
+          "opts": ["(B / S)"]
+        },
+        {
+          "n": "25.",
+          "q": "Pemetaan luas lahan sawah dan potensi tambang termasuk manfaat SIG untuk inventarisasi sumber daya alam.",
+          "opts": ["(B / S)"]
+        },
+        {
+          "n": "26.",
+          "q": "Peta rawan bencana dan jalur evakuasi termasuk manfaat SIG untuk keselamatan masyarakat.",
+          "opts": ["(B / S)"]
+        },
+        {
+          "n": "27.",
+          "q": "Peta dengan skala 1:10.000 termasuk peta skala kecil, sehingga datanya lebih umum dan luas wilayahnya lebih besar.",
+          "opts": ["(B / S)"]
+        }
+      ],
+      "gap": 2.0
+    },
+
+    {
+      "type": "h2",
+      "text": "D. Menjodohkan (28-30)",
+      "gap": 12.0
+    },
+    {
+      "type": "note",
+      "text": "Pasangkan setiap pernyataan di kolom kiri dengan pilihan yang tepat. Setiap pilihan bisa dipakai lebih dari sekali."
+    },
+    {
+      "type": "p",
+      "text": "<b>28.</b> Jenis peta menurut skala:",
+      "gap": 6.0
+    },
+    {
+      "type": "table",
+      "widths": [0.5, 0.5],
+      "header": ["Pernyataan", "Pilihan"],
+      "rows": [
+        ["a. Skala 1:2.500", "1. Peta kadaster"],
+        ["b. Skala 1:100.000", "2. Peta skala besar"],
+        ["c. Skala 1:300.000", "3. Peta skala sedang"],
+        ["d. Skala 1:800.000", "4. Peta skala kecil"],
+        ["e. Skala 1:5.000.000", "5. Peta geografis"]
+      ],
+      "size": 8.4,
+      "leading": 11.4,
+      "bold_cols": [],
+      "gap": 4.0
+    },
+    {
+      "type": "p",
+      "text": "<b>29.</b> Komponen peta:",
+      "gap": 8.0
+    },
+    {
+      "type": "table",
+      "widths": [0.5, 0.5],
+      "header": ["Pernyataan", "Pilihan"],
+      "rows": [
+        ["a. Keterangan simbol pada peta", "1. Legenda"],
+        ["b. Menentukan letak absolut", "2. Garis lintang dan bujur"],
+        ["c. Perbandingan jarak peta dengan jarak sebenarnya", "3. Skala"],
+        ["d. Peta kecil untuk menunjukkan posisi wilayah utama", "4. Inset"],
+        ["e. Menunjukkan orientasi peta", "5. Arah mata angin"]
+      ],
+      "size": 8.4,
+      "leading": 11.4,
+      "bold_cols": [],
+      "gap": 4.0
+    },
+    {
+      "type": "p",
+      "text": "<b>30.</b> Metode penelitian geografi:",
+      "gap": 8.0
+    },
+    {
+      "type": "table",
+      "widths": [0.5, 0.5],
+      "header": ["Pernyataan", "Pilihan"],
+      "rows": [
+        ["a. Rekonstruksi kejadian masa lalu dari dokumen dan peta lama", "1. Historis"],
+        ["b. Menjelaskan kondisi sekarang secara rinci", "2. Deskriptif"],
+        ["c. Menguji pengaruh variabel dalam kondisi terkendali", "3. Eksperimen"],
+        ["d. Menjangkau wilayah luas dengan sampel", "4. Survei"],
+        ["e. Memperbandingkan dua wilayah atau dua waktu", "5. Komparatif"]
+      ],
+      "size": 8.4,
+      "leading": 11.4,
+      "bold_cols": [],
+      "gap": 4.0
+    },
+
+    {
+      "type": "h2",
+      "text": "E. Esai (31-35)",
+      "gap": 12.0
+    },
+    {
+      "type": "questions",
+      "items": [
+        {
+          "n": "31.",
+          "q": "Berikan <b>tiga</b> contoh penerapan konsep esensial geografi dalam kehidupan sehari-hari. Sebutkan nama konsepnya dan jelaskan fenomena yang dimaksud.",
+          "opts": []
+        },
+        {
+          "n": "32.",
+          "q": "Dua garis ukur memiliki azimuth 70\u00b0 dan 245\u00b0. Tentukan nilai bearing kedua garis tersebut, lengkap dengan kuadran dan cara penulisannya.",
+          "opts": []
+        },
+        {
+          "n": "33.",
+          "q": "Bandingkan citra foto dan citra nonfoto dari penginderaan jauh pada lima variabel berikut: sensor, spektrum yang dipakai, wahana, sudut pandang, dan kenampakan objek.",
+          "opts": []
+        },
+        {
+          "n": "34.",
+          "q": "Sebutkan dan jelaskan komponen-komponen Sistem Informasi Geografis.",
+          "opts": []
+        },
+        {
+          "n": "35.",
+          "q": "Jelaskan tahapan atau langkah-langkah penelitian geografi secara sistematis, dari awal sampai laporan.",
+          "opts": []
+        }
+      ],
+      "gap": 2.0
+    },
+    {
+      "type": "filltable",
+      "widths": [1.0],
+      "header": null,
+      "rows": [[""], [""], [""], [""], [""], [""]],
+      "row_height": 26.0,
+      "gap": 8.0
+    },
+
+    { "type": "page_break" },
+
+    {
+      "type": "band",
+      "text": "KUNCI DAN PEMBAHASAN",
+      "subtitle": "Cocokkan setelah mengerjakan. Tiap pembahasan menunjuk ringkasan dan bagian kisi-kisi.",
+      "gap": 0
+    },
+    {
+      "type": "h2",
+      "text": "A. Pilihan Ganda (1-14)",
+      "gap": 9.55
+    },
+    {
+      "type": "table",
+      "widths": [0.26, 0.1, 0.64],
+      "header": ["Halaman", "Jawaban", "Keterangan"],
+      "rows": [
+        ["5", "1. C", "Ciri klasik: mitos dan cerita rakyat, belum ada metode ilmiah"],
+        ["5", "2. C", "Humboldt dan Ritter = geografi modern. Eratosthenes masih klasik"],
+        ["9", "3. B", "Perbedaan bentuk lahan (dataran rendah vs lereng) = morfologi"],
+        ["10", "4. A", "180 km = jarak absolut, 2 jam atau 5 jam = jarak relatif"],
+        ["15", "5. C", "Awan menara dan hujan lebat singkat = hujan konvektif"],
+        ["21", "6. B", "Uap + titik panas naik = aktivitas vulkanik, dasar peringatan dini"],
+        ["28", "7. C", "BMKG, BPS, dan foto lama = sekunder. Wawancara dan ukur hari ini = primer"],
+        ["29", "8. C", "Populasi, sampel, dan teknik analisis = bagian metode"],
+        ["30", "9. A", "Laporan ilmiah memakai bahasa baku, objektif, dan istilah keilmuan"],
+        ["12", "10. B", "Kajian satu wilayah utuh = geografi regional"],
+        ["12", "11. D", "Erupsi gunung api = litosfer, bukan hidrosfer"],
+        ["27", "12. B", "Data angka dan uji statistik = kuantitatif"],
+        ["26", "13. C", "Objektif = sesuai kenyataan, tidak dipengaruhi pendapat peneliti"],
+        ["27", "14. B", "Primer = dikumpulkan peneliti sendiri di lapangan"]
+      ],
+      "size": 8.0,
+      "leading": 11.0,
+      "bold_cols": [1],
+      "gap": 4.0
+    },
+    {
+      "type": "h2",
+      "text": "B. Pilihan Ganda Kompleks (15-18)",
+      "gap": 10.0
+    },
+    {
+      "type": "table",
+      "widths": [0.16, 0.16, 0.68],
+      "header": ["No.", "Jawaban", "Keterangan"],
+      "rows": [
+        ["15", "A, B, C, E", "Empat prinsip geografi. D (ekologi) adalah pendekatan, bukan prinsip"],
+        ["16", "A, B, C", "Tiga pendekatan geografi. D dan E adalah prinsip"],
+        ["17", "A, B, C", "Perlu data kasus, kepadatan, dan genangan. Curah hujan saja tidak cukup; waktu belajar tidak relevan"],
+        ["18", "A, B, C", "Kuesioner boleh tertutup atau terbuka. Pilihan jawaban tidak boleh bertumpang tindih"]
+      ],
+      "size": 8.2,
+      "leading": 11.2,
+      "bold_cols": [],
+      "gap": 4.0
+    },
+    {
+      "type": "h2",
+      "text": "C. Benar-Salah (19-27)",
+      "gap": 10.0
+    },
+    {
+      "type": "table",
+      "widths": [0.16, 0.16, 0.68],
+      "header": ["No.", "Jawaban", "Keterangan"],
+      "rows": [
+        ["19", "B", "Membandingkan dua waktu untuk perubahan = komparatif, bukan historis murni"],
+        ["20", "S", "Hipotesis = pernyataan dugaan yang bisa diuji, bukan pertanyaan"],
+        ["21", "B", "Sensor penyapu dari satelit, bukan kamera = citra nonfoto"],
+        ["22", "B", "Bentuk, ukuran, dan bayangan termasuk unsur interpretasi"],
+        ["23", "B", "Curah hujan dan awan untuk prakiraan cuaca = meteorologi"],
+        ["24", "S", "Digitizer, scanner, printer = perangkat keras"],
+        ["25", "B", "Sawah dan tambang = inventarisasi SDA"],
+        ["26", "B", "Peta rawan bencana dan evakuasi = keselamatan masyarakat"],
+        ["27", "S", "1:10.000 = peta skala besar, wilayah sempit dan detail"]
+      ],
+      "size": 8.2,
+      "leading": 11.2,
+      "bold_cols": [],
+      "gap": 4.0
+    },
+    {
+      "type": "h2",
+      "text": "D. Menjodohkan (28-30)",
+      "gap": 10.0
+    },
+    {
+      "type": "table",
+      "widths": [0.34, 0.33, 0.33],
+      "header": ["No. 28 (skala)", "No. 29 (komponen)", "No. 30 (metode)"],
+      "rows": [
+        ["a-1 (1:2.500, kadaster)", "a-1 (legenda)", "a-1 (historis)"],
+        ["b-2 (1:100.000, besar)", "b-2 (lintang bujur)", "b-2 (deskriptif)"],
+        ["c-3 (1:300.000, sedang)", "c-3 (skala)", "c-3 (eksperimen)"],
+        ["d-4 (1:800.000, kecil)", "d-4 (inset)", "d-4 (survei)"],
+        ["e-5 (1:5.000.000, geografis)", "e-5 (arah mata angin)", "e-5 (komparatif)"]
+      ],
+      "size": 8.2,
+      "leading": 11.2,
+      "bold_cols": [],
+      "gap": 4.0
+    },
+    {
+      "type": "h2",
+      "text": "E. Esai (31-35)",
+      "gap": 10.0
+    },
+    {
+      "type": "h3",
+      "text": "31. Tiga contoh konsep esensial (skor maksimal 6, dua poin per contoh)"
+    },
+    {
+      "type": "p",
+      "text": "Cukup contoh yang benar, nama konsepnya tepat, dan penjelasannya masuk akal. Berikut jawaban contoh:",
+      "gap": 3.0
+    },
+    {
+      "type": "bullets",
+      "items": [
+        "<b>Jarak relatif</b>: rumah ke sekolah 3 km, tetapi naik motor hanya 8 menit.",
+        "<b>Morfologi</b>: warga lereng menanam sayur, warga dataran menanam padi.",
+        "<b>Interaksi</b>: desa memasok sayur ke pasar kota, kota memasok pupuk ke desa.",
+        "<b>Aglomerasi</b>: pedagang buah berkumpul di satu jalan sehingga pembeli mudah memilih."
+      ],
+      "gap": 3.0
+    },
+    {
+      "type": "note",
+      "text": "Jawaban lain sah selama nama konsep dan fenomena cocok. Tanpa nama konsep, nilai maksimal 1 per contoh."
+    },
+    {
+      "type": "h3",
+      "text": "32. Azimuth ke bearing"
+    },
+    {
+      "type": "table",
+      "widths": [0.18, 0.22, 0.18, 0.42],
+      "header": ["Azimuth", "Kuadran", "Rumus", "Bearing"],
+      "rows": [
+        ["70\u00b0", "U-T", "= azimuth", "U 70\u00b0 T"],
+        ["245\u00b0", "S-B", "= azimuth - 180\u00b0", "S 65\u00b0 B"]
+      ],
+      "size": 8.4,
+      "leading": 11.4,
+      "bold_cols": [],
+      "gap": 3.0
+    },
+    {
+      "type": "note",
+      "text": "Wajib ada huruf arah. Jawaban \"65\u00b0\" untuk soal 245\u00b0 hanya benar setengah, karena tidak menyebut kuadran."
+    },
+    {
+      "type": "h3",
+      "text": "33. Perbandingan citra foto dan citra nonfoto"
+    },
+    {
+      "type": "table",
+      "widths": [0.24, 0.38, 0.38],
+      "header": ["Variabel", "Citra foto", "Citra nonfoto"],
+      "rows": [
+        ["Sensor", "Kamera", "Penyapu, radiometer, radar"],
+        ["Spektrum", "Tampak, dapat ditambah UV dan inframerah dekat", "Spektrum luas, termasuk inframerah termal dan gelombang mikro"],
+        ["Wahana", "Pesawat, satelit", "Satelit, balon"],
+        ["Sudut pandang", "Tegak atau miring", "Umumnya tegak"],
+        ["Kenampakan", "Menyerupai bentuk asli", "Pola atau nilai, tidak menyerupai bentuk asli"]
+      ],
+      "size": 8.4,
+      "leading": 11.4,
+      "bold_cols": [0],
+      "gap": 3.0
+    },
+    {
+      "type": "h3",
+      "text": "34. Komponen SIG"
+    },
+    {
+      "type": "bullets",
+      "items": [
+        "<b>Perangkat keras</b>: komputer, digitizer, scanner, printer.",
+        "<b>Perangkat lunak</b>: ArcGIS, QGIS, GRASS.",
+        "<b>Data</b>: peta, koordinat, atribut, citra.",
+        "<b>Manusia</b>: operator, analis, pengambil keputusan.",
+        "<b>Metode</b>: prosedur kerja dari input sampai output.",
+        "<b>Jaringan</b>: sarana berbagi data antarpengguna."
+      ],
+      "gap": 3.0
+    },
+    {
+      "type": "note",
+      "text": "Sebutkan minimal empat. Komponen manusia jarang disebut siswa, padahal tanpa manusia SIG tidak berjalan."
+    },
+    {
+      "type": "h3",
+      "text": "35. Langkah penelitian geografi"
+    },
+    {
+      "type": "bullets",
+      "items": [
+        "Menentukan dan merumuskan masalah.",
+        "Studi pendahuluan dan kajian pustaka.",
+        "Merumuskan hipotesis.",
+        "Menentukan variabel, populasi, dan sampel.",
+        "Menyusun instrumen.",
+        "Mengumpulkan data.",
+        "Mengolah dan menganalisis data.",
+        "Menarik kesimpulan.",
+        "Menyusun laporan."
+      ],
+      "gap": 3.0
+    },
+    {
+      "type": "note",
+      "text": "Urutan penting. Terbalik antara hipotesis dan kajian pustaka masih diberi nilai mengurangi, karena hipotesis butuh dasar teori."
+    },
+
+    { "type": "page_break" },
+
+    {
+      "type": "band",
+      "text": "LEMBAR CEPAT SEBELUM UJIAN",
+      "subtitle": "Fakta yang paling sering tertukar. Baca 10 menit sebelum ujian.",
+      "gap": 0
+    },
+    {
+      "type": "table",
+      "widths": [0.3, 0.7],
+      "header": ["Kalau soal bilang", "Jawab dengan"],
+      "rows": [
+        ["Mitos, cerita rakyat, pelaut", "Geografi klasik"],
+        ["Pengukuran, peta, determinisme", "Geografi modern"],
+        ["Satelit, SIG, komputer", "Geografi mutakhir"],
+        ["Dataran rendah padi, lereng teh", "Morfologi"],
+        ["180 km, 2 jam, 120 ribu", "Jarak absolut atau jarak relatif"],
+        ["Pulau sulit dijangkau", "Keterjangkauan"],
+        ["Satu wilayah lengkap", "Geografi regional"],
+        ["Persebaran", "Prinsip distribusi"],
+        ["Di wilayah mana", "Prinsip korologi"],
+        ["Dari sudut ruang, lingkungan, atau wilayah", "Pendekatan"],
+        ["Dikumpulkan peneliti sendiri", "Data primer"],
+        ["BMKG, BPS, dokumen lama", "Data sekunder"],
+        ["Sesuai kenyataan, tanpa pendapat peneliti", "Data objektif"],
+        ["Angka dan statistik", "Penelitian kuantitatif"],
+        ["Kamera, pesawat, menyerupai asli", "Citra foto"],
+        ["Penyapu, spektrum luas, pola", "Citra nonfoto"],
+        ["Awan dan hujan", "Meteorologi"],
+        ["Suhu permukaan laut, kekeringan", "Klimatologi"],
+        ["Peta rawan bencana dan evakuasi", "Keselamatan masyarakat"],
+        ["Sawah dan tambang", "Inventarisasi SDA"],
+        ["Skala 1:2.500", "Kadaster"],
+        ["Skala 1:100.000", "Skala besar"],
+        ["Skala 1:5.000.000", "Peta geografis"],
+        ["Skala makin kecil penyebutnya", "Skala makin besar, detail makin banyak"]
+      ],
+      "size": 8.2,
+      "leading": 11.2,
+      "bold_cols": [],
+      "gap": 4.0
+    },
+    {
+      "type": "callout",
+      "variant": "success",
+      "title": "Tiga jebakan paling mahal",
+      "items": [
+        "Menulis bearing sebagai angka saja. Selalu sertakan huruf arah dan kuadran.",
+        "Menyebut Eratosthenes sebagai tokoh geografi modern. Dia klasik.",
+        "Menilai peta berskala 1:10.000 sebagai peta skala kecil. Penyebut kecil berarti skala besar."
+      ],
+      "gap": 6.0
+    },
+    {
+      "type": "callout",
+      "variant": "mint",
+      "title": "Cek terakhir",
+      "text": "Setengah paket berlevel LOTS, jadi istilah harus tepat. HOTS ada 8 soal dan hampir semua meminta <b>analisis</b>, bukan ingatan: pilih data yang relevan, tafsirkan citra, dan pilih konsep yang paling pas dengan fenomena.",
+      "gap": 6.0
+    }
+  ]
+}

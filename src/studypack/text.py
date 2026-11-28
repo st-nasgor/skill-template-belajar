@@ -51,6 +51,41 @@ SUB_RISE = 0.12
 
 _TAG = re.compile(r"(</?[bi]>|</?super>|</?sub>)")
 
+# Named entities accepted in content files, so authors can write &rarr; and
+# friends without pasting raw Unicode. ReportLab's canvas draws literal text,
+# so an unexpanded "&rarr;" would appear on the page as-is.
+ENTITIES = {
+    "amp": "&", "lt": "<", "gt": ">", "quot": '"', "apos": "'",
+    "rarr": "\u2192", "larr": "\u2190", "uarr": "\u2191", "darr": "\u2193",
+    "harr": "\u2194", "hellip": "\u2026", "ndash": "\u2013", "mdash": "\u2014",
+    "bull": "\u2022", "middot": "\u00b7", "times": "\u00d7", "deg": "\u00b0",
+    "plusmn": "\u00b1", "le": "\u2264", "ge": "\u2265", "ne": "\u2260",
+    "sup2": "\u00b2", "sup3": "\u00b3", "frac12": "\u00bd", "copy": "\u00a9",
+    "nbsp": "\u00a0",
+}
+_ENTITY = re.compile(r"&(#x[0-9a-fA-F]{1,6}|#[0-9]{1,7}|[a-zA-Z][a-zA-Z0-9]{1,31});")
+
+
+def _entity_sub(match):
+    name = match.group(1)
+    if name in ENTITIES:
+        return ENTITIES[name]
+    try:
+        if name.startswith("#x"):
+            return chr(int(name[2:], 16))
+        if name.startswith("#"):
+            return chr(int(name[1:]))
+    except (ValueError, OverflowError):
+        pass
+    return match.group(0)
+
+
+def unescape(markup):
+    """Expand named and numeric HTML entities. Unknown entities stay literal."""
+    if "&" not in str(markup):
+        return str(markup)
+    return _ENTITY.sub(_entity_sub, str(markup))
+
 
 def _font_for(bold, italic):
     if bold:
@@ -70,7 +105,7 @@ class RichText:
     def _parse(markup, size, bold_default):
         runs = []
         bold, ital, script, depth = bold_default, False, None, 0
-        for piece in _TAG.split(str(markup)):
+        for piece in _TAG.split(unescape(markup)):
             if not piece:
                 continue
             if piece == "<b>":
@@ -158,4 +193,4 @@ def draw_line(c, line, x, baseline_top):
 
 
 def plain(markup):
-    return re.sub(r"</?[bi]>|</?super>|</?sub>", "", str(markup))
+    return re.sub(r"</?[bi]>|</?super>|</?sub>", "", unescape(markup))
